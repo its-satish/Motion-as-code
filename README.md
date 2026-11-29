@@ -1,8 +1,11 @@
+![Motion-as-Code Banner](docs/assets/banner.jpg)
+
 # Motion-as-Code — Programmatic Explainer Video, Voiceover & Motion Graphics Studio
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Remotion-3178C6?logo=typescript&logoColor=white)
 ![Output](https://img.shields.io/badge/Output-1080p_60fps-ff69b4)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 **Motion-as-Code** is a programmatic video-production workspace combining a Remotion-based motion-graphics engine (`MOC/`), a motion-design kit (`Motion_as_kit/`), Hinglish narration generation (`hinglish/`), and a local VoiceStudio workspace (`voicestudio/`) to turn scripts and timelines into 1080p60 explainer videos with synchronized voiceover, subtitles, and sound effects.
 
