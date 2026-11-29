@@ -1,0 +1,2086 @@
+{
+ "source": "MOC align.py (wav2vec2-base-960h CTC)",
+ "lines": [
+  {
+   "text": "Read this sentence.",
+   "start": 0.33,
+   "end": 1.68,
+   "words": [
+    {
+     "w": "Read",
+     "start": 0.33,
+     "end": 0.76
+    },
+    {
+     "w": "this",
+     "start": 0.76,
+     "end": 1.04
+    },
+    {
+     "w": "sentence.",
+     "start": 1.04,
+     "end": 1.68
+    }
+   ]
+  },
+  {
+   "text": "The cat sat on the mat",
+   "start": 2.27,
+   "end": 3.72,
+   "words": [
+    {
+     "w": "The",
+     "start": 2.27,
+     "end": 2.43
+    },
+    {
+     "w": "cat",
+     "start": 2.43,
+     "end": 2.68
+    },
+    {
+     "w": "sat",
+     "start": 2.86,
+     "end": 3.19
+    },
+    {
+     "w": "on",
+     "start": 3.19,
+     "end": 3.4
+    },
+    {
+     "w": "the",
+     "start": 3.4,
+     "end": 3.52
+    },
+    {
+     "w": "mat",
+     "start": 3.52,
+     "end": 3.72
+    }
+   ]
+  },
+  {
+   "text": "because it was tired.",
+   "start": 4.44,
+   "end": 5.83,
+   "words": [
+    {
+     "w": "because",
+     "start": 4.44,
+     "end": 4.88
+    },
+    {
+     "w": "it",
+     "start": 4.88,
+     "end": 5.02
+    },
+    {
+     "w": "was",
+     "start": 5.02,
+     "end": 5.37
+    },
+    {
+     "w": "tired.",
+     "start": 5.37,
+     "end": 5.83
+    }
+   ]
+  },
+  {
+   "text": "You instantly know what it means.",
+   "start": 6.7,
+   "end": 8.33,
+   "words": [
+    {
+     "w": "You",
+     "start": 6.7,
+     "end": 6.98
+    },
+    {
+     "w": "instantly",
+     "start": 6.98,
+     "end": 7.46
+    },
+    {
+     "w": "know",
+     "start": 7.46,
+     "end": 7.64
+    },
+    {
+     "w": "what",
+     "start": 7.64,
+     "end": 7.8
+    },
+    {
+     "w": "it",
+     "start": 7.8,
+     "end": 7.9
+    },
+    {
+     "w": "means.",
+     "start": 7.9,
+     "end": 8.33
+    }
+   ]
+  },
+  {
+   "text": "A machine does not.",
+   "start": 9.1,
+   "end": 10.47,
+   "words": [
+    {
+     "w": "A",
+     "start": 9.1,
+     "end": 9.2
+    },
+    {
+     "w": "machine",
+     "start": 9.2,
+     "end": 9.76
+    },
+    {
+     "w": "does",
+     "start": 9.76,
+     "end": 10.02
+    },
+    {
+     "w": "not.",
+     "start": 10.02,
+     "end": 10.47
+    }
+   ]
+  },
+  {
+   "text": "Not without a trick.",
+   "start": 11.2,
+   "end": 12.3,
+   "words": [
+    {
+     "w": "Not",
+     "start": 11.2,
+     "end": 11.54
+    },
+    {
+     "w": "without",
+     "start": 11.54,
+     "end": 11.96
+    },
+    {
+     "w": "a",
+     "start": 11.96,
+     "end": 12.03
+    },
+    {
+     "w": "trick.",
+     "start": 12.03,
+     "end": 12.3
+    }
+   ]
+  },
+  {
+   "text": "A trick called attention.",
+   "start": 13.11,
+   "end": 14.62,
+   "words": [
+    {
+     "w": "A",
+     "start": 13.11,
+     "end": 13.25
+    },
+    {
+     "w": "trick",
+     "start": 13.25,
+     "end": 13.5
+    },
+    {
+     "w": "called",
+     "start": 13.75,
+     "end": 14.06
+    },
+    {
+     "w": "attention.",
+     "start": 14.06,
+     "end": 14.62
+    }
+   ]
+  },
+  {
+   "text": "This is attention.",
+   "start": 15.62,
+   "end": 16.9,
+   "words": [
+    {
+     "w": "This",
+     "start": 15.62,
+     "end": 15.96
+    },
+    {
+     "w": "is",
+     "start": 15.96,
+     "end": 16.33
+    },
+    {
+     "w": "attention.",
+     "start": 16.33,
+     "end": 16.9
+    }
+   ]
+  },
+  {
+   "text": "The engine inside",
+   "start": 17.54,
+   "end": 18.67,
+   "words": [
+    {
+     "w": "The",
+     "start": 17.54,
+     "end": 17.72
+    },
+    {
+     "w": "engine",
+     "start": 17.72,
+     "end": 18.04
+    },
+    {
+     "w": "inside",
+     "start": 18.04,
+     "end": 18.67
+    }
+   ]
+  },
+  {
+   "text": "every modern language model.",
+   "start": 19.28,
+   "end": 20.94,
+   "words": [
+    {
+     "w": "every",
+     "start": 19.28,
+     "end": 19.66
+    },
+    {
+     "w": "modern",
+     "start": 19.66,
+     "end": 20.1
+    },
+    {
+     "w": "language",
+     "start": 20.1,
+     "end": 20.54
+    },
+    {
+     "w": "model.",
+     "start": 20.54,
+     "end": 20.94
+    }
+   ]
+  },
+  {
+   "text": "Three ideas make it work.",
+   "start": 21.66,
+   "end": 22.87,
+   "words": [
+    {
+     "w": "Three",
+     "start": 21.66,
+     "end": 21.96
+    },
+    {
+     "w": "ideas",
+     "start": 21.96,
+     "end": 22.38
+    },
+    {
+     "w": "make",
+     "start": 22.38,
+     "end": 22.58
+    },
+    {
+     "w": "it",
+     "start": 22.58,
+     "end": 22.66
+    },
+    {
+     "w": "work.",
+     "start": 22.66,
+     "end": 22.87
+    }
+   ]
+  },
+  {
+   "text": "Query, key, and value.",
+   "start": 23.6,
+   "end": 24.94,
+   "words": [
+    {
+     "w": "Query,",
+     "start": 23.6,
+     "end": 24.07
+    },
+    {
+     "w": "key,",
+     "start": 24.07,
+     "end": 24.38
+    },
+    {
+     "w": "and",
+     "start": 24.38,
+     "end": 24.52
+    },
+    {
+     "w": "value.",
+     "start": 24.52,
+     "end": 24.94
+    }
+   ]
+  },
+  {
+   "text": "Here is our sentence again.",
+   "start": 26.05,
+   "end": 27.57,
+   "words": [
+    {
+     "w": "Here",
+     "start": 26.05,
+     "end": 26.46
+    },
+    {
+     "w": "is",
+     "start": 26.46,
+     "end": 26.68
+    },
+    {
+     "w": "our",
+     "start": 26.68,
+     "end": 26.84
+    },
+    {
+     "w": "sentence",
+     "start": 26.84,
+     "end": 27.24
+    },
+    {
+     "w": "again.",
+     "start": 27.24,
+     "end": 27.57
+    }
+   ]
+  },
+  {
+   "text": "Word by word.",
+   "start": 28.28,
+   "end": 29.43,
+   "words": [
+    {
+     "w": "Word",
+     "start": 28.28,
+     "end": 28.72
+    },
+    {
+     "w": "by",
+     "start": 28.72,
+     "end": 28.98
+    },
+    {
+     "w": "word.",
+     "start": 28.98,
+     "end": 29.43
+    }
+   ]
+  },
+  {
+   "text": "Picture every word asking a question.",
+   "start": 30.04,
+   "end": 31.94,
+   "words": [
+    {
+     "w": "Picture",
+     "start": 30.04,
+     "end": 30.5
+    },
+    {
+     "w": "every",
+     "start": 30.5,
+     "end": 30.72
+    },
+    {
+     "w": "word",
+     "start": 30.72,
+     "end": 31.02
+    },
+    {
+     "w": "asking",
+     "start": 31.02,
+     "end": 31.34
+    },
+    {
+     "w": "a",
+     "start": 31.34,
+     "end": 31.42
+    },
+    {
+     "w": "question.",
+     "start": 31.42,
+     "end": 31.94
+    }
+   ]
+  },
+  {
+   "text": "And holding an answer.",
+   "start": 32.59,
+   "end": 33.9,
+   "words": [
+    {
+     "w": "And",
+     "start": 32.59,
+     "end": 32.96
+    },
+    {
+     "w": "holding",
+     "start": 32.96,
+     "end": 33.42
+    },
+    {
+     "w": "an",
+     "start": 33.42,
+     "end": 33.6
+    },
+    {
+     "w": "answer.",
+     "start": 33.6,
+     "end": 33.9
+    }
+   ]
+  },
+  {
+   "text": "Step one. Query.",
+   "start": 35.07,
+   "end": 36.31,
+   "words": [
+    {
+     "w": "Step",
+     "start": 35.07,
+     "end": 35.54
+    },
+    {
+     "w": "one.",
+     "start": 35.54,
+     "end": 35.8
+    },
+    {
+     "w": "Query.",
+     "start": 35.8,
+     "end": 36.31
+    }
+   ]
+  },
+  {
+   "text": "The word it sends",
+   "start": 36.98,
+   "end": 38.45,
+   "words": [
+    {
+     "w": "The",
+     "start": 36.98,
+     "end": 37.16
+    },
+    {
+     "w": "word",
+     "start": 37.16,
+     "end": 37.6
+    },
+    {
+     "w": "it",
+     "start": 37.6,
+     "end": 37.64
+    },
+    {
+     "w": "sends",
+     "start": 37.86,
+     "end": 38.45
+    }
+   ]
+  },
+  {
+   "text": "out a query:",
+   "start": 39.04,
+   "end": 40.24,
+   "words": [
+    {
+     "w": "out",
+     "start": 39.04,
+     "end": 39.33
+    },
+    {
+     "w": "a",
+     "start": 39.5,
+     "end": 39.65
+    },
+    {
+     "w": "query:",
+     "start": 39.65,
+     "end": 40.24
+    }
+   ]
+  },
+  {
+   "text": "what do I refer to?",
+   "start": 40.83,
+   "end": 42.18,
+   "words": [
+    {
+     "w": "what",
+     "start": 40.83,
+     "end": 41.04
+    },
+    {
+     "w": "do",
+     "start": 41.04,
+     "end": 41.26
+    },
+    {
+     "w": "I",
+     "start": 41.26,
+     "end": 41.4
+    },
+    {
+     "w": "refer",
+     "start": 41.4,
+     "end": 41.86
+    },
+    {
+     "w": "to?",
+     "start": 41.86,
+     "end": 42.18
+    }
+   ]
+  },
+  {
+   "text": "A query is simply",
+   "start": 42.76,
+   "end": 44.27,
+   "words": [
+    {
+     "w": "A",
+     "start": 42.76,
+     "end": 42.96
+    },
+    {
+     "w": "query",
+     "start": 42.96,
+     "end": 43.54
+    },
+    {
+     "w": "is",
+     "start": 43.54,
+     "end": 43.68
+    },
+    {
+     "w": "simply",
+     "start": 43.68,
+     "end": 44.27
+    }
+   ]
+  },
+  {
+   "text": "a question one word asks",
+   "start": 44.95,
+   "end": 46.57,
+   "words": [
+    {
+     "w": "a",
+     "start": 44.95,
+     "end": 45.1
+    },
+    {
+     "w": "question",
+     "start": 45.1,
+     "end": 45.58
+    },
+    {
+     "w": "one",
+     "start": 45.58,
+     "end": 45.7
+    },
+    {
+     "w": "word",
+     "start": 45.7,
+     "end": 46.12
+    },
+    {
+     "w": "asks",
+     "start": 46.12,
+     "end": 46.57
+    }
+   ]
+  },
+  {
+   "text": "of all the others.",
+   "start": 47.18,
+   "end": 48.54,
+   "words": [
+    {
+     "w": "of",
+     "start": 47.18,
+     "end": 47.54
+    },
+    {
+     "w": "all",
+     "start": 47.54,
+     "end": 47.78
+    },
+    {
+     "w": "the",
+     "start": 47.78,
+     "end": 47.98
+    },
+    {
+     "w": "others.",
+     "start": 47.98,
+     "end": 48.54
+    }
+   ]
+  },
+  {
+   "text": "Step two. Key.",
+   "start": 49.76,
+   "end": 50.86,
+   "words": [
+    {
+     "w": "Step",
+     "start": 49.76,
+     "end": 50.06
+    },
+    {
+     "w": "two.",
+     "start": 50.06,
+     "end": 50.5
+    },
+    {
+     "w": "Key.",
+     "start": 50.5,
+     "end": 50.86
+    }
+   ]
+  },
+  {
+   "text": "Every other word holds a key,",
+   "start": 51.49,
+   "end": 53.3,
+   "words": [
+    {
+     "w": "Every",
+     "start": 51.49,
+     "end": 51.8
+    },
+    {
+     "w": "other",
+     "start": 51.8,
+     "end": 52.04
+    },
+    {
+     "w": "word",
+     "start": 52.04,
+     "end": 52.46
+    },
+    {
+     "w": "holds",
+     "start": 52.46,
+     "end": 52.82
+    },
+    {
+     "w": "a",
+     "start": 52.82,
+     "end": 52.9
+    },
+    {
+     "w": "key,",
+     "start": 52.9,
+     "end": 53.3
+    }
+   ]
+  },
+  {
+   "text": "a label of what it offers.",
+   "start": 53.98,
+   "end": 55.55,
+   "words": [
+    {
+     "w": "a",
+     "start": 53.98,
+     "end": 54.12
+    },
+    {
+     "w": "label",
+     "start": 54.12,
+     "end": 54.48
+    },
+    {
+     "w": "of",
+     "start": 54.48,
+     "end": 54.58
+    },
+    {
+     "w": "what",
+     "start": 54.58,
+     "end": 54.78
+    },
+    {
+     "w": "it",
+     "start": 54.78,
+     "end": 54.96
+    },
+    {
+     "w": "offers.",
+     "start": 54.96,
+     "end": 55.55
+    }
+   ]
+  },
+  {
+   "text": "Cat's key might say:",
+   "start": 56.17,
+   "end": 57.71,
+   "words": [
+    {
+     "w": "Cat's",
+     "start": 56.17,
+     "end": 56.62
+    },
+    {
+     "w": "key",
+     "start": 56.62,
+     "end": 57.02
+    },
+    {
+     "w": "might",
+     "start": 57.02,
+     "end": 57.22
+    },
+    {
+     "w": "say:",
+     "start": 57.36,
+     "end": 57.71
+    }
+   ]
+  },
+  {
+   "text": "I am a noun,",
+   "start": 58.46,
+   "end": 59.46,
+   "words": [
+    {
+     "w": "I",
+     "start": 58.46,
+     "end": 58.62
+    },
+    {
+     "w": "am",
+     "start": 58.62,
+     "end": 58.8
+    },
+    {
+     "w": "a",
+     "start": 58.8,
+     "end": 58.94
+    },
+    {
+     "w": "noun,",
+     "start": 58.94,
+     "end": 59.46
+    }
+   ]
+  },
+  {
+   "text": "an animal, a living thing.",
+   "start": 60.24,
+   "end": 61.82,
+   "words": [
+    {
+     "w": "an",
+     "start": 60.24,
+     "end": 60.46
+    },
+    {
+     "w": "animal,",
+     "start": 60.46,
+     "end": 60.94
+    },
+    {
+     "w": "a",
+     "start": 60.94,
+     "end": 61.04
+    },
+    {
+     "w": "living",
+     "start": 61.04,
+     "end": 61.36
+    },
+    {
+     "w": "thing.",
+     "start": 61.36,
+     "end": 61.82
+    }
+   ]
+  },
+  {
+   "text": "Mat's key says something different:",
+   "start": 62.42,
+   "end": 64.34,
+   "words": [
+    {
+     "w": "Mat's",
+     "start": 62.42,
+     "end": 62.84
+    },
+    {
+     "w": "key",
+     "start": 62.84,
+     "end": 63.22
+    },
+    {
+     "w": "says",
+     "start": 63.22,
+     "end": 63.48
+    },
+    {
+     "w": "something",
+     "start": 63.48,
+     "end": 63.9
+    },
+    {
+     "w": "different:",
+     "start": 63.9,
+     "end": 64.34
+    }
+   ]
+  },
+  {
+   "text": "I am a flat object,",
+   "start": 64.93,
+   "end": 66.13,
+   "words": [
+    {
+     "w": "I",
+     "start": 64.93,
+     "end": 65.14
+    },
+    {
+     "w": "am",
+     "start": 65.14,
+     "end": 65.28
+    },
+    {
+     "w": "a",
+     "start": 65.28,
+     "end": 65.4
+    },
+    {
+     "w": "flat",
+     "start": 65.4,
+     "end": 65.82
+    },
+    {
+     "w": "object,",
+     "start": 65.82,
+     "end": 66.13
+    }
+   ]
+  },
+  {
+   "text": "a place.",
+   "start": 66.79,
+   "end": 67.77,
+   "words": [
+    {
+     "w": "a",
+     "start": 66.79,
+     "end": 66.98
+    },
+    {
+     "w": "place.",
+     "start": 66.98,
+     "end": 67.77
+    }
+   ]
+  },
+  {
+   "text": "Step three. Match.",
+   "start": 68.9,
+   "end": 70.13,
+   "words": [
+    {
+     "w": "Step",
+     "start": 68.9,
+     "end": 69.14
+    },
+    {
+     "w": "three.",
+     "start": 69.14,
+     "end": 69.48
+    },
+    {
+     "w": "Match.",
+     "start": 69.62,
+     "end": 70.13
+    }
+   ]
+  },
+  {
+   "text": "The query is compared",
+   "start": 70.78,
+   "end": 72.24,
+   "words": [
+    {
+     "w": "The",
+     "start": 70.78,
+     "end": 70.92
+    },
+    {
+     "w": "query",
+     "start": 70.92,
+     "end": 71.48
+    },
+    {
+     "w": "is",
+     "start": 71.48,
+     "end": 71.59
+    },
+    {
+     "w": "compared",
+     "start": 71.59,
+     "end": 72.24
+    }
+   ]
+  },
+  {
+   "text": "against every key",
+   "start": 72.85,
+   "end": 74.19,
+   "words": [
+    {
+     "w": "against",
+     "start": 72.85,
+     "end": 73.36
+    },
+    {
+     "w": "every",
+     "start": 73.36,
+     "end": 73.71
+    },
+    {
+     "w": "key",
+     "start": 73.71,
+     "end": 74.19
+    }
+   ]
+  },
+  {
+   "text": "with a dot product.",
+   "start": 74.78,
+   "end": 75.93,
+   "words": [
+    {
+     "w": "with",
+     "start": 74.78,
+     "end": 74.96
+    },
+    {
+     "w": "a",
+     "start": 74.96,
+     "end": 75.06
+    },
+    {
+     "w": "dot",
+     "start": 75.06,
+     "end": 75.36
+    },
+    {
+     "w": "product.",
+     "start": 75.47,
+     "end": 75.93
+    }
+   ]
+  },
+  {
+   "text": "A closer match",
+   "start": 77.0,
+   "end": 77.97,
+   "words": [
+    {
+     "w": "A",
+     "start": 77.0,
+     "end": 77.12
+    },
+    {
+     "w": "closer",
+     "start": 77.12,
+     "end": 77.56
+    },
+    {
+     "w": "match",
+     "start": 77.56,
+     "end": 77.97
+    }
+   ]
+  },
+  {
+   "text": "between query and key",
+   "start": 78.67,
+   "end": 80.06,
+   "words": [
+    {
+     "w": "between",
+     "start": 78.67,
+     "end": 79.08
+    },
+    {
+     "w": "query",
+     "start": 79.08,
+     "end": 79.5
+    },
+    {
+     "w": "and",
+     "start": 79.5,
+     "end": 79.61
+    },
+    {
+     "w": "key",
+     "start": 79.61,
+     "end": 80.06
+    }
+   ]
+  },
+  {
+   "text": "scores higher.",
+   "start": 80.86,
+   "end": 82.06,
+   "words": [
+    {
+     "w": "scores",
+     "start": 80.86,
+     "end": 81.44
+    },
+    {
+     "w": "higher.",
+     "start": 81.54,
+     "end": 82.06
+    }
+   ]
+  },
+  {
+   "text": "A softmax turns those scores",
+   "start": 82.68,
+   "end": 84.38,
+   "words": [
+    {
+     "w": "A",
+     "start": 82.68,
+     "end": 82.78
+    },
+    {
+     "w": "softmax",
+     "start": 82.78,
+     "end": 83.22
+    },
+    {
+     "w": "turns",
+     "start": 83.36,
+     "end": 83.68
+    },
+    {
+     "w": "those",
+     "start": 83.68,
+     "end": 83.88
+    },
+    {
+     "w": "scores",
+     "start": 83.88,
+     "end": 84.38
+    }
+   ]
+  },
+  {
+   "text": "into weights",
+   "start": 85.02,
+   "end": 85.97,
+   "words": [
+    {
+     "w": "into",
+     "start": 85.02,
+     "end": 85.4
+    },
+    {
+     "w": "weights",
+     "start": 85.4,
+     "end": 85.97
+    }
+   ]
+  },
+  {
+   "text": "that add up to one.",
+   "start": 86.75,
+   "end": 88.04,
+   "words": [
+    {
+     "w": "that",
+     "start": 86.75,
+     "end": 86.95
+    },
+    {
+     "w": "add",
+     "start": 87.08,
+     "end": 87.34
+    },
+    {
+     "w": "up",
+     "start": 87.34,
+     "end": 87.46
+    },
+    {
+     "w": "to",
+     "start": 87.46,
+     "end": 87.76
+    },
+    {
+     "w": "one.",
+     "start": 87.76,
+     "end": 88.04
+    }
+   ]
+  },
+  {
+   "text": "Step four. Value.",
+   "start": 89.24,
+   "end": 90.54,
+   "words": [
+    {
+     "w": "Step",
+     "start": 89.24,
+     "end": 89.5
+    },
+    {
+     "w": "four.",
+     "start": 89.5,
+     "end": 90.04
+    },
+    {
+     "w": "Value.",
+     "start": 90.04,
+     "end": 90.54
+    }
+   ]
+  },
+  {
+   "text": "Each word also carries a value,",
+   "start": 91.15,
+   "end": 92.89,
+   "words": [
+    {
+     "w": "Each",
+     "start": 91.15,
+     "end": 91.42
+    },
+    {
+     "w": "word",
+     "start": 91.42,
+     "end": 91.76
+    },
+    {
+     "w": "also",
+     "start": 91.76,
+     "end": 92.08
+    },
+    {
+     "w": "carries",
+     "start": 92.08,
+     "end": 92.44
+    },
+    {
+     "w": "a",
+     "start": 92.44,
+     "end": 92.52
+    },
+    {
+     "w": "value,",
+     "start": 92.52,
+     "end": 92.89
+    }
+   ]
+  },
+  {
+   "text": "the information it actually holds.",
+   "start": 93.56,
+   "end": 95.28,
+   "words": [
+    {
+     "w": "the",
+     "start": 93.56,
+     "end": 93.68
+    },
+    {
+     "w": "information",
+     "start": 93.68,
+     "end": 94.22
+    },
+    {
+     "w": "it",
+     "start": 94.22,
+     "end": 94.35
+    },
+    {
+     "w": "actually",
+     "start": 94.35,
+     "end": 94.9
+    },
+    {
+     "w": "holds.",
+     "start": 94.9,
+     "end": 95.28
+    }
+   ]
+  },
+  {
+   "text": "Attention blends every value together,",
+   "start": 96.0,
+   "end": 98.24,
+   "words": [
+    {
+     "w": "Attention",
+     "start": 96.0,
+     "end": 96.56
+    },
+    {
+     "w": "blends",
+     "start": 96.56,
+     "end": 96.94
+    },
+    {
+     "w": "every",
+     "start": 96.94,
+     "end": 97.24
+    },
+    {
+     "w": "value",
+     "start": 97.24,
+     "end": 97.68
+    },
+    {
+     "w": "together,",
+     "start": 97.68,
+     "end": 98.24
+    }
+   ]
+  },
+  {
+   "text": "weighted by those matching scores.",
+   "start": 99.03,
+   "end": 100.78,
+   "words": [
+    {
+     "w": "weighted",
+     "start": 99.03,
+     "end": 99.38
+    },
+    {
+     "w": "by",
+     "start": 99.38,
+     "end": 99.58
+    },
+    {
+     "w": "those",
+     "start": 99.58,
+     "end": 99.84
+    },
+    {
+     "w": "matching",
+     "start": 99.84,
+     "end": 100.28
+    },
+    {
+     "w": "scores.",
+     "start": 100.28,
+     "end": 100.78
+    }
+   ]
+  },
+  {
+   "text": "Cat's value dominates the blend,",
+   "start": 101.5,
+   "end": 103.38,
+   "words": [
+    {
+     "w": "Cat's",
+     "start": 101.5,
+     "end": 101.84
+    },
+    {
+     "w": "value",
+     "start": 101.84,
+     "end": 102.28
+    },
+    {
+     "w": "dominates",
+     "start": 102.28,
+     "end": 102.78
+    },
+    {
+     "w": "the",
+     "start": 102.78,
+     "end": 102.94
+    },
+    {
+     "w": "blend,",
+     "start": 102.94,
+     "end": 103.38
+    }
+   ]
+  },
+  {
+   "text": "because it scored",
+   "start": 103.9,
+   "end": 105.55,
+   "words": [
+    {
+     "w": "because",
+     "start": 103.9,
+     "end": 104.69
+    },
+    {
+     "w": "it",
+     "start": 104.83,
+     "end": 105.02
+    },
+    {
+     "w": "scored",
+     "start": 105.02,
+     "end": 105.55
+    }
+   ]
+  },
+  {
+   "text": "the highest match.",
+   "start": 106.14,
+   "end": 107.57,
+   "words": [
+    {
+     "w": "the",
+     "start": 106.14,
+     "end": 106.38
+    },
+    {
+     "w": "highest",
+     "start": 106.38,
+     "end": 106.97
+    },
+    {
+     "w": "match.",
+     "start": 106.97,
+     "end": 107.57
+    }
+   ]
+  },
+  {
+   "text": "Attention.",
+   "start": 108.56,
+   "end": 109.23,
+   "words": [
+    {
+     "w": "Attention.",
+     "start": 108.56,
+     "end": 109.23
+    }
+   ]
+  },
+  {
+   "text": "That blend becomes",
+   "start": 109.9,
+   "end": 111.29,
+   "words": [
+    {
+     "w": "That",
+     "start": 109.9,
+     "end": 110.16
+    },
+    {
+     "w": "blend",
+     "start": 110.16,
+     "end": 110.58
+    },
+    {
+     "w": "becomes",
+     "start": 110.58,
+     "end": 111.29
+    }
+   ]
+  },
+  {
+   "text": "the new meaning",
+   "start": 111.93,
+   "end": 113.25,
+   "words": [
+    {
+     "w": "the",
+     "start": 111.93,
+     "end": 112.16
+    },
+    {
+     "w": "new",
+     "start": 112.16,
+     "end": 112.68
+    },
+    {
+     "w": "meaning",
+     "start": 112.68,
+     "end": 113.25
+    }
+   ]
+  },
+  {
+   "text": "of the word it,",
+   "start": 113.86,
+   "end": 114.98,
+   "words": [
+    {
+     "w": "of",
+     "start": 113.86,
+     "end": 114.14
+    },
+    {
+     "w": "the",
+     "start": 114.14,
+     "end": 114.32
+    },
+    {
+     "w": "word",
+     "start": 114.32,
+     "end": 114.77
+    },
+    {
+     "w": "it,",
+     "start": 114.77,
+     "end": 114.98
+    }
+   ]
+  },
+  {
+   "text": "now pointing at cat.",
+   "start": 115.79,
+   "end": 117.16,
+   "words": [
+    {
+     "w": "now",
+     "start": 115.79,
+     "end": 116.2
+    },
+    {
+     "w": "pointing",
+     "start": 116.37,
+     "end": 116.82
+    },
+    {
+     "w": "at",
+     "start": 116.82,
+     "end": 116.86
+    },
+    {
+     "w": "cat.",
+     "start": 116.96,
+     "end": 117.16
+    }
+   ]
+  },
+  {
+   "text": "Every word does this",
+   "start": 118.19,
+   "end": 119.53,
+   "words": [
+    {
+     "w": "Every",
+     "start": 118.19,
+     "end": 118.56
+    },
+    {
+     "w": "word",
+     "start": 118.56,
+     "end": 118.88
+    },
+    {
+     "w": "does",
+     "start": 118.88,
+     "end": 119.16
+    },
+    {
+     "w": "this",
+     "start": 119.16,
+     "end": 119.53
+    }
+   ]
+  },
+  {
+   "text": "for every other word,",
+   "start": 120.14,
+   "end": 121.71,
+   "words": [
+    {
+     "w": "for",
+     "start": 120.14,
+     "end": 120.54
+    },
+    {
+     "w": "every",
+     "start": 120.54,
+     "end": 120.92
+    },
+    {
+     "w": "other",
+     "start": 120.92,
+     "end": 121.2
+    },
+    {
+     "w": "word,",
+     "start": 121.2,
+     "end": 121.71
+    }
+   ]
+  },
+  {
+   "text": "all at the same time.",
+   "start": 122.52,
+   "end": 123.69,
+   "words": [
+    {
+     "w": "all",
+     "start": 122.52,
+     "end": 122.78
+    },
+    {
+     "w": "at",
+     "start": 122.78,
+     "end": 122.87
+    },
+    {
+     "w": "the",
+     "start": 122.87,
+     "end": 123.02
+    },
+    {
+     "w": "same",
+     "start": 123.02,
+     "end": 123.32
+    },
+    {
+     "w": "time.",
+     "start": 123.32,
+     "end": 123.69
+    }
+   ]
+  },
+  {
+   "text": "That parallel matching is why",
+   "start": 124.26,
+   "end": 125.79,
+   "words": [
+    {
+     "w": "That",
+     "start": 124.26,
+     "end": 124.5
+    },
+    {
+     "w": "parallel",
+     "start": 124.5,
+     "end": 124.9
+    },
+    {
+     "w": "matching",
+     "start": 124.9,
+     "end": 125.3
+    },
+    {
+     "w": "is",
+     "start": 125.3,
+     "end": 125.44
+    },
+    {
+     "w": "why",
+     "start": 125.44,
+     "end": 125.79
+    }
+   ]
+  },
+  {
+   "text": "transformers can read",
+   "start": 126.5,
+   "end": 128.15,
+   "words": [
+    {
+     "w": "transformers",
+     "start": 126.5,
+     "end": 127.42
+    },
+    {
+     "w": "can",
+     "start": 127.42,
+     "end": 127.7
+    },
+    {
+     "w": "read",
+     "start": 127.7,
+     "end": 128.15
+    }
+   ]
+  },
+  {
+   "text": "a whole page at once.",
+   "start": 128.76,
+   "end": 130.27,
+   "words": [
+    {
+     "w": "a",
+     "start": 128.76,
+     "end": 128.92
+    },
+    {
+     "w": "whole",
+     "start": 128.92,
+     "end": 129.28
+    },
+    {
+     "w": "page",
+     "start": 129.28,
+     "end": 129.7
+    },
+    {
+     "w": "at",
+     "start": 129.7,
+     "end": 129.94
+    },
+    {
+     "w": "once.",
+     "start": 129.94,
+     "end": 130.27
+    }
+   ]
+  },
+  {
+   "text": "This is the exact mechanism",
+   "start": 131.26,
+   "end": 132.91,
+   "words": [
+    {
+     "w": "This",
+     "start": 131.26,
+     "end": 131.54
+    },
+    {
+     "w": "is",
+     "start": 131.54,
+     "end": 131.66
+    },
+    {
+     "w": "the",
+     "start": 131.66,
+     "end": 131.82
+    },
+    {
+     "w": "exact",
+     "start": 131.82,
+     "end": 132.18
+    },
+    {
+     "w": "mechanism",
+     "start": 132.27,
+     "end": 132.91
+    }
+   ]
+  },
+  {
+   "text": "inside models like GPT,",
+   "start": 133.55,
+   "end": 135.23,
+   "words": [
+    {
+     "w": "inside",
+     "start": 133.55,
+     "end": 133.98
+    },
+    {
+     "w": "models",
+     "start": 133.98,
+     "end": 134.4
+    },
+    {
+     "w": "like",
+     "start": 134.4,
+     "end": 134.64
+    },
+    {
+     "w": "GPT,",
+     "start": 134.64,
+     "end": 135.23,
+     "syl": [
+      [
+       134.64,
+       134.8
+      ],
+      [
+       134.8,
+       134.96
+      ],
+      [
+       134.96,
+       135.23
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "letting them understand context",
+   "start": 135.81,
+   "end": 137.47,
+   "words": [
+    {
+     "w": "letting",
+     "start": 135.81,
+     "end": 136.1
+    },
+    {
+     "w": "them",
+     "start": 136.1,
+     "end": 136.29
+    },
+    {
+     "w": "understand",
+     "start": 136.29,
+     "end": 136.88
+    },
+    {
+     "w": "context",
+     "start": 136.88,
+     "end": 137.47
+    }
+   ]
+  },
+  {
+   "text": "instead of guessing.",
+   "start": 138.15,
+   "end": 139.5,
+   "words": [
+    {
+     "w": "instead",
+     "start": 138.15,
+     "end": 138.74
+    },
+    {
+     "w": "of",
+     "start": 138.74,
+     "end": 138.96
+    },
+    {
+     "w": "guessing.",
+     "start": 138.96,
+     "end": 139.5
+    }
+   ]
+  },
+  {
+   "text": "No lookup table",
+   "start": 140.67,
+   "end": 141.55,
+   "words": [
+    {
+     "w": "No",
+     "start": 140.67,
+     "end": 140.86
+    },
+    {
+     "w": "lookup",
+     "start": 140.86,
+     "end": 141.1
+    },
+    {
+     "w": "table",
+     "start": 141.19,
+     "end": 141.55
+    }
+   ]
+  },
+  {
+   "text": "and no hand written rules,",
+   "start": 142.14,
+   "end": 143.75,
+   "words": [
+    {
+     "w": "and",
+     "start": 142.14,
+     "end": 142.32
+    },
+    {
+     "w": "no",
+     "start": 142.32,
+     "end": 142.58
+    },
+    {
+     "w": "hand",
+     "start": 142.58,
+     "end": 142.9
+    },
+    {
+     "w": "written",
+     "start": 142.9,
+     "end": 143.24
+    },
+    {
+     "w": "rules,",
+     "start": 143.24,
+     "end": 143.75
+    }
+   ]
+  },
+  {
+   "text": "just math learning what matters.",
+   "start": 144.35,
+   "end": 145.98,
+   "words": [
+    {
+     "w": "just",
+     "start": 144.35,
+     "end": 144.59
+    },
+    {
+     "w": "math",
+     "start": 144.59,
+     "end": 144.93
+    },
+    {
+     "w": "learning",
+     "start": 144.93,
+     "end": 145.26
+    },
+    {
+     "w": "what",
+     "start": 145.26,
+     "end": 145.46
+    },
+    {
+     "w": "matters.",
+     "start": 145.46,
+     "end": 145.98
+    }
+   ]
+  },
+  {
+   "text": "So remember three names, one trick.",
+   "start": 147.14,
+   "end": 148.87,
+   "words": [
+    {
+     "w": "So",
+     "start": 147.14,
+     "end": 147.3
+    },
+    {
+     "w": "remember",
+     "start": 147.3,
+     "end": 147.66
+    },
+    {
+     "w": "three",
+     "start": 147.66,
+     "end": 147.9
+    },
+    {
+     "w": "names,",
+     "start": 147.9,
+     "end": 148.3
+    },
+    {
+     "w": "one",
+     "start": 148.3,
+     "end": 148.46
+    },
+    {
+     "w": "trick.",
+     "start": 148.46,
+     "end": 148.87
+    }
+   ]
+  },
+  {
+   "text": "Query asks the question.",
+   "start": 149.5,
+   "end": 150.93,
+   "words": [
+    {
+     "w": "Query",
+     "start": 149.5,
+     "end": 150.04
+    },
+    {
+     "w": "asks",
+     "start": 150.04,
+     "end": 150.34
+    },
+    {
+     "w": "the",
+     "start": 150.34,
+     "end": 150.45
+    },
+    {
+     "w": "question.",
+     "start": 150.45,
+     "end": 150.93
+    }
+   ]
+  },
+  {
+   "text": "Key offers the answer.",
+   "start": 151.52,
+   "end": 152.8,
+   "words": [
+    {
+     "w": "Key",
+     "start": 151.52,
+     "end": 151.87
+    },
+    {
+     "w": "offers",
+     "start": 151.87,
+     "end": 152.3
+    },
+    {
+     "w": "the",
+     "start": 152.3,
+     "end": 152.52
+    },
+    {
+     "w": "answer.",
+     "start": 152.52,
+     "end": 152.8
+    }
+   ]
+  },
+  {
+   "text": "Value delivers the meaning.",
+   "start": 153.45,
+   "end": 155.01,
+   "words": [
+    {
+     "w": "Value",
+     "start": 153.45,
+     "end": 154.02
+    },
+    {
+     "w": "delivers",
+     "start": 154.02,
+     "end": 154.48
+    },
+    {
+     "w": "the",
+     "start": 154.48,
+     "end": 154.62
+    },
+    {
+     "w": "meaning.",
+     "start": 154.62,
+     "end": 155.01
+    }
+   ]
+  },
+  {
+   "text": "That is how",
+   "start": 156.07,
+   "end": 157.25,
+   "words": [
+    {
+     "w": "That",
+     "start": 156.07,
+     "end": 156.46
+    },
+    {
+     "w": "is",
+     "start": 156.46,
+     "end": 156.72
+    },
+    {
+     "w": "how",
+     "start": 156.72,
+     "end": 157.25
+    }
+   ]
+  },
+  {
+   "text": "a machine learns",
+   "start": 157.94,
+   "end": 159.25,
+   "words": [
+    {
+     "w": "a",
+     "start": 157.94,
+     "end": 158.08
+    },
+    {
+     "w": "machine",
+     "start": 158.08,
+     "end": 158.66
+    },
+    {
+     "w": "learns",
+     "start": 158.66,
+     "end": 159.25
+    }
+   ]
+  },
+  {
+   "text": "what a word",
+   "start": 160.2,
+   "end": 160.77,
+   "words": [
+    {
+     "w": "what",
+     "start": 160.2,
+     "end": 160.36
+    },
+    {
+     "w": "a",
+     "start": 160.36,
+     "end": 160.42
+    },
+    {
+     "w": "word",
+     "start": 160.42,
+     "end": 160.77
+    }
+   ]
+  },
+  {
+   "text": "is really pointing at.",
+   "start": 161.77,
+   "end": 163.15,
+   "words": [
+    {
+     "w": "is",
+     "start": 161.77,
+     "end": 161.98
+    },
+    {
+     "w": "really",
+     "start": 161.98,
+     "end": 162.34
+    },
+    {
+     "w": "pointing",
+     "start": 162.34,
+     "end": 162.79
+    },
+    {
+     "w": "at.",
+     "start": 163.02,
+     "end": 163.15
+    }
+   ]
+  }
+ ]
+}

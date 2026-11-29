@@ -1,0 +1,20 @@
+{
+  "title": "CNN Explainer",
+  "voice": {
+    "instruct": "male, low pitch",
+    "seed": 22,
+    "language": "en",
+    "num_step": 32,
+    "takes": 3,
+    "speed": 1.0
+  },
+  "gap_line": 0.5,
+  "gap_paragraph": 0.9,
+  "lead_in": 0.3,
+  "tail": 1.2,
+  "theme": {
+    "signal": "#22C3FF",
+    "ember": "#8BE1FF",
+    "blood": "#0B6FA8"
+  }
+}

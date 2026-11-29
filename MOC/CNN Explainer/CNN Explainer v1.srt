@@ -1,0 +1,175 @@
+1
+00:00:00,480 --> 00:00:02,200
+How does a computer recognise a
+
+2
+00:00:02,220 --> 00:00:03,510
+handwritten number?
+
+3
+00:00:03,930 --> 00:00:06,360
+It uses a CNN, a convolutional neural
+
+4
+00:00:06,380 --> 00:00:08,300
+network, and in two minutes you will see
+
+5
+00:00:08,320 --> 00:00:09,290
+how it works.
+
+6
+00:00:10,020 --> 00:00:12,020
+To a computer, an image is not a picture
+
+7
+00:00:12,040 --> 00:00:12,840
+at all.
+
+8
+00:00:13,160 --> 00:00:15,240
+Here is a handwritten seven, and here are
+
+9
+00:00:15,260 --> 00:00:16,060
+its pixels.
+
+10
+00:00:18,600 --> 00:00:18,580
+brightness, from zero for black to 255 for white.
+
+11
+00:00:18,600 --> 00:00:22,630
+brightness, from zero for black to 255 for white.
+
+12
+00:00:23,460 --> 00:00:25,350
+The first layer is a convolution.
+
+13
+00:00:25,750 --> 00:00:28,760
+A tiny 3×3 filter slides across the image,
+
+14
+00:00:28,800 --> 00:00:30,030
+one step at a time.
+
+15
+00:00:30,490 --> 00:00:32,800
+At every step it multiplies and adds, and
+
+16
+00:00:32,820 --> 00:00:34,900
+writes one number into a new grid.
+
+17
+00:00:35,330 --> 00:00:37,660
+That grid is a feature map, and it lights
+
+18
+00:00:37,680 --> 00:00:39,910
+up wherever the filter found an edge.
+
+19
+00:00:40,650 --> 00:00:42,220
+Next comes pooling.
+
+20
+00:00:42,560 --> 00:00:44,800
+A small window keeps only the strongest
+
+21
+00:00:44,820 --> 00:00:47,380
+value in each patch, so the map shrinks
+
+22
+00:00:47,400 --> 00:00:49,220
+but the important signal stays.
+
+23
+00:00:50,070 --> 00:00:52,320
+A real network stacks these layers again
+
+24
+00:00:52,340 --> 00:00:53,140
+and again.
+
+25
+00:00:56,070 --> 00:00:56,050
+each one deeper and more abstract than the last.
+
+26
+00:00:56,070 --> 00:00:58,910
+each one deeper and more abstract than the last.
+
+27
+00:01:01,460 --> 00:01:01,440
+find curves, and deep layers find whole shapes.
+
+28
+00:01:01,460 --> 00:01:04,450
+find curves, and deep layers find whole shapes.
+
+29
+00:01:05,210 --> 00:01:07,440
+At the end, a dense layer turns all of
+
+30
+00:01:07,460 --> 00:01:09,490
+those features into ten scores, one for
+
+31
+00:01:09,510 --> 00:01:10,380
+every digit.
+
+32
+00:01:10,850 --> 00:01:12,860
+The highest score wins, and the network
+
+33
+00:01:12,880 --> 00:01:13,900
+says seven.
+
+34
+00:01:14,740 --> 00:01:16,780
+Why not use a normal network instead?
+
+35
+00:01:19,580 --> 00:01:19,560
+every neuron, which means millions of weights.
+
+36
+00:01:19,580 --> 00:01:22,510
+every neuron, which means millions of weights.
+
+37
+00:01:22,920 --> 00:01:25,210
+A CNN reuses the same small filters
+
+38
+00:01:25,230 --> 00:01:27,550
+everywhere, so it needs far fewer weights
+
+39
+00:01:27,570 --> 00:01:28,930
+and learns much faster.
+
+40
+00:01:29,380 --> 00:01:32,880
+That is why a simple CNN reaches about 99%
+
+41
+00:01:32,900 --> 00:01:34,730
+accuracy on handwritten digits.
+
+42
+00:01:38,400 --> 00:01:38,380
+shrinks them, and dense layers make the decision.
+
+43
+00:01:38,400 --> 00:01:41,050
+shrinks them, and dense layers make the decision.
+
+44
+00:01:41,640 --> 00:01:43,600
+That is how a machine learns to see.

@@ -1,0 +1,1353 @@
+{
+ "source": "align_vo.py (wav2vec2-base-960h CTC)",
+ "lines": [
+  {
+   "text": "What if I told you… you can create motion graphics like this without even opening After Effects?",
+   "start": 0.02,
+   "end": 5.84,
+   "words": [
+    {
+     "w": "What",
+     "start": 0.02,
+     "end": 0.16
+    },
+    {
+     "w": "if",
+     "start": 0.16,
+     "end": 0.28
+    },
+    {
+     "w": "I",
+     "start": 0.28,
+     "end": 0.39
+    },
+    {
+     "w": "told",
+     "start": 0.39,
+     "end": 0.72
+    },
+    {
+     "w": "you…",
+     "start": 0.72,
+     "end": 1.07
+    },
+    {
+     "w": "you",
+     "start": 1.44,
+     "end": 1.63
+    },
+    {
+     "w": "can",
+     "start": 1.63,
+     "end": 1.84
+    },
+    {
+     "w": "create",
+     "start": 1.84,
+     "end": 2.14
+    },
+    {
+     "w": "motion",
+     "start": 2.14,
+     "end": 2.56
+    },
+    {
+     "w": "graphics",
+     "start": 2.56,
+     "end": 3.06
+    },
+    {
+     "w": "like",
+     "start": 3.06,
+     "end": 3.3
+    },
+    {
+     "w": "this",
+     "start": 3.3,
+     "end": 3.67
+    },
+    {
+     "w": "without",
+     "start": 4.04,
+     "end": 4.38
+    },
+    {
+     "w": "even",
+     "start": 4.38,
+     "end": 4.58
+    },
+    {
+     "w": "opening",
+     "start": 4.58,
+     "end": 5.06
+    },
+    {
+     "w": "After",
+     "start": 5.06,
+     "end": 5.34
+    },
+    {
+     "w": "Effects?",
+     "start": 5.34,
+     "end": 5.84
+    }
+   ]
+  },
+  {
+   "text": "And no — I’m not talking about an After Effects MCP.",
+   "start": 6.42,
+   "end": 9.13,
+   "words": [
+    {
+     "w": "And",
+     "start": 6.42,
+     "end": 6.64
+    },
+    {
+     "w": "no",
+     "start": 6.64,
+     "end": 6.96
+    },
+    {
+     "w": "—",
+     "start": 6.96,
+     "end": 6.96
+    },
+    {
+     "w": "I’m",
+     "start": 6.96,
+     "end": 7.1
+    },
+    {
+     "w": "not",
+     "start": 7.1,
+     "end": 7.26
+    },
+    {
+     "w": "talking",
+     "start": 7.26,
+     "end": 7.52
+    },
+    {
+     "w": "about",
+     "start": 7.52,
+     "end": 7.72
+    },
+    {
+     "w": "an",
+     "start": 7.72,
+     "end": 7.86
+    },
+    {
+     "w": "After",
+     "start": 7.86,
+     "end": 8.1
+    },
+    {
+     "w": "Effects",
+     "start": 8.1,
+     "end": 8.5
+    },
+    {
+     "w": "MCP.",
+     "start": 8.5,
+     "end": 9.13,
+     "syl": [
+      [
+       8.5,
+       8.64
+      ],
+      [
+       8.64,
+       8.84
+      ],
+      [
+       8.84,
+       9.13
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "This is Claude Opus 5.5.",
+   "start": 9.77,
+   "end": 11.66,
+   "words": [
+    {
+     "w": "This",
+     "start": 9.77,
+     "end": 9.96
+    },
+    {
+     "w": "is",
+     "start": 9.96,
+     "end": 10.04
+    },
+    {
+     "w": "Claude",
+     "start": 10.04,
+     "end": 10.38
+    },
+    {
+     "w": "Opus",
+     "start": 10.38,
+     "end": 10.7
+    },
+    {
+     "w": "5.5.",
+     "start": 10.7,
+     "end": 11.66,
+     "syl": [
+      [
+       10.7,
+       10.98
+      ],
+      [
+       10.98,
+       11.26
+      ],
+      [
+       11.26,
+       11.66
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Instead of controlling After Effects, you basically tell Claude what you want the animation to look like.",
+   "start": 12.29,
+   "end": 18.19,
+   "words": [
+    {
+     "w": "Instead",
+     "start": 12.29,
+     "end": 12.74
+    },
+    {
+     "w": "of",
+     "start": 12.74,
+     "end": 12.84
+    },
+    {
+     "w": "controlling",
+     "start": 12.84,
+     "end": 13.48
+    },
+    {
+     "w": "After",
+     "start": 13.48,
+     "end": 13.78
+    },
+    {
+     "w": "Effects,",
+     "start": 13.78,
+     "end": 14.24
+    },
+    {
+     "w": "you",
+     "start": 14.68,
+     "end": 14.9
+    },
+    {
+     "w": "basically",
+     "start": 14.9,
+     "end": 15.43
+    },
+    {
+     "w": "tell",
+     "start": 15.43,
+     "end": 15.75
+    },
+    {
+     "w": "Claude",
+     "start": 15.75,
+     "end": 16.28
+    },
+    {
+     "w": "what",
+     "start": 16.58,
+     "end": 16.74
+    },
+    {
+     "w": "you",
+     "start": 16.74,
+     "end": 16.9
+    },
+    {
+     "w": "want",
+     "start": 16.9,
+     "end": 17.11
+    },
+    {
+     "w": "the",
+     "start": 17.11,
+     "end": 17.28
+    },
+    {
+     "w": "animation",
+     "start": 17.28,
+     "end": 17.72
+    },
+    {
+     "w": "to",
+     "start": 17.72,
+     "end": 17.86
+    },
+    {
+     "w": "look",
+     "start": 17.86,
+     "end": 18.05
+    },
+    {
+     "w": "like.",
+     "start": 18.05,
+     "end": 18.19
+    }
+   ]
+  },
+  {
+   "text": "For example:",
+   "start": 18.94,
+   "end": 20.1,
+   "words": [
+    {
+     "w": "For",
+     "start": 18.94,
+     "end": 19.32
+    },
+    {
+     "w": "example:",
+     "start": 19.32,
+     "end": 20.1
+    }
+   ]
+  },
+  {
+   "text": "“Create a 15-second cinematic motion graphics sequence with kinetic typography, smooth shape transitions, 3D elements and seamless camera movement.”",
+   "start": 20.96,
+   "end": 30.3,
+   "words": [
+    {
+     "w": "“Create",
+     "start": 20.96,
+     "end": 21.26
+    },
+    {
+     "w": "a",
+     "start": 21.26,
+     "end": 21.38
+    },
+    {
+     "w": "15-second",
+     "start": 21.38,
+     "end": 22.32,
+     "syl": [
+      [
+       21.38,
+       21.9
+      ],
+      [
+       21.9,
+       22.32
+      ]
+     ]
+    },
+    {
+     "w": "cinematic",
+     "start": 22.32,
+     "end": 22.85
+    },
+    {
+     "w": "motion",
+     "start": 22.85,
+     "end": 23.32
+    },
+    {
+     "w": "graphics",
+     "start": 23.32,
+     "end": 23.76
+    },
+    {
+     "w": "sequence",
+     "start": 23.76,
+     "end": 24.22
+    },
+    {
+     "w": "with",
+     "start": 24.54,
+     "end": 24.7
+    },
+    {
+     "w": "kinetic",
+     "start": 24.7,
+     "end": 25.06
+    },
+    {
+     "w": "typography,",
+     "start": 25.06,
+     "end": 25.83
+    },
+    {
+     "w": "smooth",
+     "start": 26.04,
+     "end": 26.54
+    },
+    {
+     "w": "shape",
+     "start": 26.54,
+     "end": 26.77
+    },
+    {
+     "w": "transitions,",
+     "start": 26.77,
+     "end": 27.49
+    },
+    {
+     "w": "3D",
+     "start": 27.92,
+     "end": 28.38,
+     "syl": [
+      [
+       27.92,
+       28.16
+      ],
+      [
+       28.16,
+       28.38
+      ]
+     ]
+    },
+    {
+     "w": "elements",
+     "start": 28.38,
+     "end": 28.87
+    },
+    {
+     "w": "and",
+     "start": 29.05,
+     "end": 29.24
+    },
+    {
+     "w": "seamless",
+     "start": 29.24,
+     "end": 29.65
+    },
+    {
+     "w": "camera",
+     "start": 29.65,
+     "end": 30.0
+    },
+    {
+     "w": "movement.”",
+     "start": 30.0,
+     "end": 30.3
+    }
+   ]
+  },
+  {
+   "text": "And this is where it gets crazy.",
+   "start": 31.09,
+   "end": 32.74,
+   "words": [
+    {
+     "w": "And",
+     "start": 31.09,
+     "end": 31.22
+    },
+    {
+     "w": "this",
+     "start": 31.22,
+     "end": 31.4
+    },
+    {
+     "w": "is",
+     "start": 31.4,
+     "end": 31.5
+    },
+    {
+     "w": "where",
+     "start": 31.5,
+     "end": 31.7
+    },
+    {
+     "w": "it",
+     "start": 31.7,
+     "end": 31.77
+    },
+    {
+     "w": "gets",
+     "start": 31.77,
+     "end": 32.16
+    },
+    {
+     "w": "crazy.",
+     "start": 32.16,
+     "end": 32.74
+    }
+   ]
+  },
+  {
+   "text": "Claude doesn’t actually generate an MP4 directly.",
+   "start": 33.35,
+   "end": 36.38,
+   "words": [
+    {
+     "w": "Claude",
+     "start": 33.35,
+     "end": 33.78
+    },
+    {
+     "w": "doesn’t",
+     "start": 33.78,
+     "end": 34.14
+    },
+    {
+     "w": "actually",
+     "start": 34.14,
+     "end": 34.5
+    },
+    {
+     "w": "generate",
+     "start": 34.5,
+     "end": 35.01
+    },
+    {
+     "w": "an",
+     "start": 35.01,
+     "end": 35.22
+    },
+    {
+     "w": "MP4",
+     "start": 35.22,
+     "end": 35.76,
+     "syl": [
+      [
+       35.22,
+       35.3
+      ],
+      [
+       35.3,
+       35.52
+      ],
+      [
+       35.52,
+       35.76
+      ]
+     ]
+    },
+    {
+     "w": "directly.",
+     "start": 35.76,
+     "end": 36.38
+    }
+   ]
+  },
+  {
+   "text": "It writes the animation itself as code.",
+   "start": 36.99,
+   "end": 39.01,
+   "words": [
+    {
+     "w": "It",
+     "start": 36.99,
+     "end": 37.12
+    },
+    {
+     "w": "writes",
+     "start": 37.12,
+     "end": 37.39
+    },
+    {
+     "w": "the",
+     "start": 37.39,
+     "end": 37.54
+    },
+    {
+     "w": "animation",
+     "start": 37.54,
+     "end": 37.98
+    },
+    {
+     "w": "itself",
+     "start": 37.98,
+     "end": 38.4
+    },
+    {
+     "w": "as",
+     "start": 38.4,
+     "end": 38.56
+    },
+    {
+     "w": "code.",
+     "start": 38.56,
+     "end": 39.01
+    }
+   ]
+  },
+  {
+   "text": "The text, shapes, positions, easing, transitions, particles — basically every visual element is defined mathematically over time.",
+   "start": 39.66,
+   "end": 47.3,
+   "words": [
+    {
+     "w": "The",
+     "start": 39.66,
+     "end": 39.79
+    },
+    {
+     "w": "text,",
+     "start": 39.79,
+     "end": 40.06
+    },
+    {
+     "w": "shapes,",
+     "start": 40.25,
+     "end": 40.79
+    },
+    {
+     "w": "positions,",
+     "start": 40.88,
+     "end": 41.5
+    },
+    {
+     "w": "easing,",
+     "start": 41.5,
+     "end": 41.92
+    },
+    {
+     "w": "transitions,",
+     "start": 41.92,
+     "end": 42.6
+    },
+    {
+     "w": "particles",
+     "start": 42.6,
+     "end": 43.12
+    },
+    {
+     "w": "—",
+     "start": 43.12,
+     "end": 43.56
+    },
+    {
+     "w": "basically",
+     "start": 43.56,
+     "end": 44.17
+    },
+    {
+     "w": "every",
+     "start": 44.17,
+     "end": 44.5
+    },
+    {
+     "w": "visual",
+     "start": 44.5,
+     "end": 44.86
+    },
+    {
+     "w": "element",
+     "start": 44.86,
+     "end": 45.19
+    },
+    {
+     "w": "is",
+     "start": 45.19,
+     "end": 45.36
+    },
+    {
+     "w": "defined",
+     "start": 45.36,
+     "end": 45.86
+    },
+    {
+     "w": "mathematically",
+     "start": 45.86,
+     "end": 46.66
+    },
+    {
+     "w": "over",
+     "start": 46.66,
+     "end": 46.89
+    },
+    {
+     "w": "time.",
+     "start": 46.89,
+     "end": 47.3
+    }
+   ]
+  },
+  {
+   "text": "Then that code is rendered frame by frame and turned into a video.",
+   "start": 47.92,
+   "end": 51.53,
+   "words": [
+    {
+     "w": "Then",
+     "start": 47.92,
+     "end": 48.08
+    },
+    {
+     "w": "that",
+     "start": 48.08,
+     "end": 48.3
+    },
+    {
+     "w": "code",
+     "start": 48.3,
+     "end": 48.6
+    },
+    {
+     "w": "is",
+     "start": 48.6,
+     "end": 48.74
+    },
+    {
+     "w": "rendered",
+     "start": 48.74,
+     "end": 49.15
+    },
+    {
+     "w": "frame",
+     "start": 49.27,
+     "end": 49.56
+    },
+    {
+     "w": "by",
+     "start": 49.56,
+     "end": 49.76
+    },
+    {
+     "w": "frame",
+     "start": 49.76,
+     "end": 50.12
+    },
+    {
+     "w": "and",
+     "start": 50.49,
+     "end": 50.63
+    },
+    {
+     "w": "turned",
+     "start": 50.63,
+     "end": 50.9
+    },
+    {
+     "w": "into",
+     "start": 50.9,
+     "end": 51.12
+    },
+    {
+     "w": "a",
+     "start": 51.12,
+     "end": 51.18
+    },
+    {
+     "w": "video.",
+     "start": 51.18,
+     "end": 51.53
+    }
+   ]
+  },
+  {
+   "text": "So instead of: After Effects → layers → keyframes → graph editor → render",
+   "start": 52.16,
+   "end": 56.74,
+   "words": [
+    {
+     "w": "So",
+     "start": 52.16,
+     "end": 52.36
+    },
+    {
+     "w": "instead",
+     "start": 52.36,
+     "end": 52.74
+    },
+    {
+     "w": "of:",
+     "start": 52.74,
+     "end": 52.94
+    },
+    {
+     "w": "After",
+     "start": 53.34,
+     "end": 53.64
+    },
+    {
+     "w": "Effects",
+     "start": 53.64,
+     "end": 54.0
+    },
+    {
+     "w": "→",
+     "start": 54.0,
+     "end": 54.22
+    },
+    {
+     "w": "layers",
+     "start": 54.22,
+     "end": 54.66
+    },
+    {
+     "w": "→",
+     "start": 54.66,
+     "end": 54.79
+    },
+    {
+     "w": "keyframes",
+     "start": 54.79,
+     "end": 55.36
+    },
+    {
+     "w": "→",
+     "start": 55.36,
+     "end": 55.48
+    },
+    {
+     "w": "graph",
+     "start": 55.48,
+     "end": 55.8
+    },
+    {
+     "w": "editor",
+     "start": 55.8,
+     "end": 56.18
+    },
+    {
+     "w": "→",
+     "start": 56.18,
+     "end": 56.34
+    },
+    {
+     "w": "render",
+     "start": 56.34,
+     "end": 56.74
+    }
+   ]
+  },
+  {
+   "text": "you’re essentially doing: Prompt → code → render → video.",
+   "start": 57.38,
+   "end": 60.74,
+   "words": [
+    {
+     "w": "you’re",
+     "start": 57.38,
+     "end": 57.56
+    },
+    {
+     "w": "essentially",
+     "start": 57.56,
+     "end": 58.02
+    },
+    {
+     "w": "doing:",
+     "start": 58.02,
+     "end": 58.33
+    },
+    {
+     "w": "Prompt",
+     "start": 58.52,
+     "end": 58.96
+    },
+    {
+     "w": "→",
+     "start": 59.06,
+     "end": 59.24
+    },
+    {
+     "w": "code",
+     "start": 59.24,
+     "end": 59.6
+    },
+    {
+     "w": "→",
+     "start": 59.6,
+     "end": 59.78
+    },
+    {
+     "w": "render",
+     "start": 59.78,
+     "end": 60.12
+    },
+    {
+     "w": "→",
+     "start": 60.12,
+     "end": 60.3
+    },
+    {
+     "w": "video.",
+     "start": 60.3,
+     "end": 60.74
+    }
+   ]
+  },
+  {
+   "text": "And because the animation is procedural, you can literally tell Claude:",
+   "start": 61.44,
+   "end": 65.52,
+   "words": [
+    {
+     "w": "And",
+     "start": 61.44,
+     "end": 61.6
+    },
+    {
+     "w": "because",
+     "start": 61.6,
+     "end": 61.94
+    },
+    {
+     "w": "the",
+     "start": 61.94,
+     "end": 62.12
+    },
+    {
+     "w": "animation",
+     "start": 62.12,
+     "end": 62.68
+    },
+    {
+     "w": "is",
+     "start": 62.68,
+     "end": 62.82
+    },
+    {
+     "w": "procedural,",
+     "start": 62.82,
+     "end": 63.59
+    },
+    {
+     "w": "you",
+     "start": 63.87,
+     "end": 64.02
+    },
+    {
+     "w": "can",
+     "start": 64.02,
+     "end": 64.22
+    },
+    {
+     "w": "literally",
+     "start": 64.22,
+     "end": 64.65
+    },
+    {
+     "w": "tell",
+     "start": 64.65,
+     "end": 64.99
+    },
+    {
+     "w": "Claude:",
+     "start": 64.99,
+     "end": 65.52
+    }
+   ]
+  },
+  {
+   "text": "“Make this transition smoother.”",
+   "start": 66.22,
+   "end": 67.78,
+   "words": [
+    {
+     "w": "“Make",
+     "start": 66.22,
+     "end": 66.46
+    },
+    {
+     "w": "this",
+     "start": 66.46,
+     "end": 66.64
+    },
+    {
+     "w": "transition",
+     "start": 66.64,
+     "end": 67.26
+    },
+    {
+     "w": "smoother.”",
+     "start": 67.26,
+     "end": 67.78
+    }
+   ]
+  },
+  {
+   "text": "“Change the colour.”",
+   "start": 68.44,
+   "end": 69.69,
+   "words": [
+    {
+     "w": "“Change",
+     "start": 68.44,
+     "end": 69.04
+    },
+    {
+     "w": "the",
+     "start": 69.04,
+     "end": 69.24
+    },
+    {
+     "w": "colour.”",
+     "start": 69.24,
+     "end": 69.69
+    }
+   ]
+  },
+  {
+   "text": "“Slow this section down.”",
+   "start": 70.39,
+   "end": 71.85,
+   "words": [
+    {
+     "w": "“Slow",
+     "start": 70.39,
+     "end": 70.82
+    },
+    {
+     "w": "this",
+     "start": 70.82,
+     "end": 71.02
+    },
+    {
+     "w": "section",
+     "start": 71.02,
+     "end": 71.4
+    },
+    {
+     "w": "down.”",
+     "start": 71.4,
+     "end": 71.85
+    }
+   ]
+  },
+  {
+   "text": "“Make the ending seamlessly loop into the beginning.”",
+   "start": 72.45,
+   "end": 75.27,
+   "words": [
+    {
+     "w": "“Make",
+     "start": 72.45,
+     "end": 72.78
+    },
+    {
+     "w": "the",
+     "start": 72.78,
+     "end": 73.0
+    },
+    {
+     "w": "ending",
+     "start": 73.0,
+     "end": 73.46
+    },
+    {
+     "w": "seamlessly",
+     "start": 73.46,
+     "end": 74.16
+    },
+    {
+     "w": "loop",
+     "start": 74.16,
+     "end": 74.42
+    },
+    {
+     "w": "into",
+     "start": 74.42,
+     "end": 74.7
+    },
+    {
+     "w": "the",
+     "start": 74.7,
+     "end": 74.82
+    },
+    {
+     "w": "beginning.”",
+     "start": 74.82,
+     "end": 75.27
+    }
+   ]
+  },
+  {
+   "text": "And it can modify the underlying animation instead of you manually moving hundreds of keyframes.",
+   "start": 75.92,
+   "end": 81.45,
+   "words": [
+    {
+     "w": "And",
+     "start": 75.92,
+     "end": 76.04
+    },
+    {
+     "w": "it",
+     "start": 76.04,
+     "end": 76.14
+    },
+    {
+     "w": "can",
+     "start": 76.14,
+     "end": 76.36
+    },
+    {
+     "w": "modify",
+     "start": 76.36,
+     "end": 77.0
+    },
+    {
+     "w": "the",
+     "start": 77.0,
+     "end": 77.2
+    },
+    {
+     "w": "underlying",
+     "start": 77.2,
+     "end": 77.74
+    },
+    {
+     "w": "animation",
+     "start": 77.74,
+     "end": 78.36
+    },
+    {
+     "w": "instead",
+     "start": 78.55,
+     "end": 78.92
+    },
+    {
+     "w": "of",
+     "start": 78.92,
+     "end": 79.02
+    },
+    {
+     "w": "you",
+     "start": 79.02,
+     "end": 79.22
+    },
+    {
+     "w": "manually",
+     "start": 79.22,
+     "end": 79.78
+    },
+    {
+     "w": "moving",
+     "start": 79.78,
+     "end": 80.34
+    },
+    {
+     "w": "hundreds",
+     "start": 80.34,
+     "end": 80.8
+    },
+    {
+     "w": "of",
+     "start": 80.8,
+     "end": 80.9
+    },
+    {
+     "w": "keyframes.",
+     "start": 80.9,
+     "end": 81.45
+    }
+   ]
+  },
+  {
+   "text": "Does this replace After Effects?",
+   "start": 82.16,
+   "end": 83.79,
+   "words": [
+    {
+     "w": "Does",
+     "start": 82.16,
+     "end": 82.34
+    },
+    {
+     "w": "this",
+     "start": 82.34,
+     "end": 82.54
+    },
+    {
+     "w": "replace",
+     "start": 82.54,
+     "end": 83.06
+    },
+    {
+     "w": "After",
+     "start": 83.06,
+     "end": 83.34
+    },
+    {
+     "w": "Effects?",
+     "start": 83.34,
+     "end": 83.79
+    }
+   ]
+  },
+  {
+   "text": "Not really.",
+   "start": 84.53,
+   "end": 85.57,
+   "words": [
+    {
+     "w": "Not",
+     "start": 84.53,
+     "end": 85.0
+    },
+    {
+     "w": "really.",
+     "start": 85.0,
+     "end": 85.57
+    }
+   ]
+  },
+  {
+   "text": "But for certain types of motion graphics…",
+   "start": 86.34,
+   "end": 88.63,
+   "words": [
+    {
+     "w": "But",
+     "start": 86.34,
+     "end": 86.54
+    },
+    {
+     "w": "for",
+     "start": 86.54,
+     "end": 86.82
+    },
+    {
+     "w": "certain",
+     "start": 86.82,
+     "end": 87.2
+    },
+    {
+     "w": "types",
+     "start": 87.2,
+     "end": 87.54
+    },
+    {
+     "w": "of",
+     "start": 87.54,
+     "end": 87.72
+    },
+    {
+     "w": "motion",
+     "start": 87.72,
+     "end": 88.1
+    },
+    {
+     "w": "graphics…",
+     "start": 88.1,
+     "end": 88.63
+    }
+   ]
+  },
+  {
+   "text": "the fact that you can go from an idea to a working animation without touching a timeline is pretty insane.",
+   "start": 89.26,
+   "end": 95.3,
+   "words": [
+    {
+     "w": "the",
+     "start": 89.26,
+     "end": 89.4
+    },
+    {
+     "w": "fact",
+     "start": 89.4,
+     "end": 89.62
+    },
+    {
+     "w": "that",
+     "start": 89.62,
+     "end": 89.76
+    },
+    {
+     "w": "you",
+     "start": 89.76,
+     "end": 89.87
+    },
+    {
+     "w": "can",
+     "start": 89.87,
+     "end": 90.1
+    },
+    {
+     "w": "go",
+     "start": 90.1,
+     "end": 90.42
+    },
+    {
+     "w": "from",
+     "start": 90.42,
+     "end": 90.62
+    },
+    {
+     "w": "an",
+     "start": 90.62,
+     "end": 90.74
+    },
+    {
+     "w": "idea",
+     "start": 90.74,
+     "end": 91.18
+    },
+    {
+     "w": "to",
+     "start": 91.18,
+     "end": 91.38
+    },
+    {
+     "w": "a",
+     "start": 91.38,
+     "end": 91.48
+    },
+    {
+     "w": "working",
+     "start": 91.48,
+     "end": 91.9
+    },
+    {
+     "w": "animation",
+     "start": 91.9,
+     "end": 92.46
+    },
+    {
+     "w": "without",
+     "start": 92.67,
+     "end": 92.92
+    },
+    {
+     "w": "touching",
+     "start": 93.01,
+     "end": 93.46
+    },
+    {
+     "w": "a",
+     "start": 93.46,
+     "end": 93.54
+    },
+    {
+     "w": "timeline",
+     "start": 93.54,
+     "end": 94.11
+    },
+    {
+     "w": "is",
+     "start": 94.31,
+     "end": 94.51
+    },
+    {
+     "w": "pretty",
+     "start": 94.51,
+     "end": 94.82
+    },
+    {
+     "w": "insane.",
+     "start": 94.82,
+     "end": 95.3
+    }
+   ]
+  }
+ ]
+}

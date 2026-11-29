@@ -1,0 +1,9 @@
+{
+  "title": "Untitled",
+  "voice": { "takes": 3, "speed": 1.0 },
+  "gap_line": 0.65,
+  "gap_paragraph": 1.0,
+  "lead_in": 0.3,
+  "tail": 1.2,
+  "theme": { "signal": "#FF4D12", "ember": "#FF8A3D", "blood": "#C21D0B" }
+}

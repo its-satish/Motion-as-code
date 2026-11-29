@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Remotion / Electron / Bun
+node_modules/
+.next/
+dist/
+build/
+.turbo/
+*.tsbuildinfo
+*.log
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+Github.txt
+
+# Rendered Video, Audio & Large Model/Installer Binaries
+**/out/
+*.mp4
+*.mov
+*.wav
+*.exe
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.ckpt
+*.db
+*.sqlite
+
+# Archives
+*.zip
+*.7z
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

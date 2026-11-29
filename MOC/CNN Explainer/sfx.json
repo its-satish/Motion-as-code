@@ -1,0 +1,52 @@
+{
+  "cut_sound": "whoosh_soft",
+  "cut_db": -21,
+  "cues": [
+    { "sound": "ui_blip", "line": "A computer cannot", "word": "numbers.", "db": -20 },
+    { "sound": "riser", "line": "This is a CNN", "word": "CNN,", "db": -22 },
+    { "sound": "impact_slam", "line": "This is a CNN", "word": "CNN,", "db": -16 },
+    { "sound": "typewriter", "line": "This is a CNN", "word": "convolutional", "type": true, "db": -30 },
+    { "sound": "pen_tick", "line": "Here is our handwritten seven", "word": "seven.", "db": -22 },
+    { "sound": "whoosh_fast", "line": "Zoom in, and it falls apart", "word": "pixels.", "offset": -0.15, "db": -20 },
+    { "sound": "falling_pieces", "line": "Zoom in, and it falls apart", "word": "pixels.", "db": -24 },
+    { "sound": "ui_tick", "line": "Each pixel is one number", "word": "number,", "db": -20 },
+
+    { "sound": "impact_slam", "line": "Step one. Convolution.", "word": "Step", "db": -17 },
+    { "sound": "impact_small", "line": "Step one. Convolution.", "word": "one.", "db": -17 },
+    { "sound": "impact_slam", "line": "Step one. Convolution.", "word": "Convolution.", "db": -15 },
+    { "sound": "scan_sweep", "line": "A tiny 3×3 filter slides", "word": "slides", "db": -23 },
+    { "sound": "spark_ignite", "line": "And look, it lights up", "word": "edges", "db": -22 },
+
+    { "sound": "impact_slam", "line": "Step two. Pooling.", "word": "Step", "db": -17 },
+    { "sound": "impact_small", "line": "Step two. Pooling.", "word": "two.", "db": -17 },
+    { "sound": "impact_slam", "line": "Step two. Pooling.", "word": "Pooling.", "db": -15 },
+    { "sound": "scan_sweep", "line": "A small window keeps", "word": "keeps", "db": -24 },
+
+    { "sound": "impact_small", "line": "Now stack it", "word": "stack", "db": -20 },
+    { "sound": "impact_small", "line": "Now stack it", "word": "Again,", "db": -20 },
+    { "sound": "impact_small", "line": "Now stack it", "word": "again,", "db": -20 },
+    { "sound": "impact_small", "line": "Now stack it", "word": "again.", "db": -19 },
+    { "sound": "pen_tick", "line": "Early layers see edges", "word": "edges.", "db": -20 },
+    { "sound": "pen_tick", "line": "Middle layers see curves", "word": "curves.", "db": -20 },
+    { "sound": "pen_tick", "line": "Deep layers see whole shapes", "word": "shapes.", "db": -20 },
+
+    { "sound": "impact_slam", "line": "Step three. The decision.", "word": "Step", "db": -17 },
+    { "sound": "impact_small", "line": "Step three. The decision.", "word": "three.", "db": -17 },
+    { "sound": "impact_slam", "line": "Step three. The decision.", "word": "decision.", "db": -15 },
+    { "sound": "ui_tick", "line": "A dense layer turns", "word": "ten", "db": -21 },
+    { "sound": "riser", "line": "The highest score wins", "word": "wins.", "db": -23 },
+    { "sound": "impact_slam", "line": "Seven.", "word": "Seven.", "db": -14 },
+    { "sound": "confirm_chime", "line": "Seven.", "word": "Seven.", "edge": "end", "db": -19 },
+
+    { "sound": "paper_slide", "line": "But why not just use", "word": "But", "offset": -0.2, "db": -22 },
+    { "sound": "marker_strike", "line": "That is millions of weights", "word": "millions", "db": -21 },
+    { "sound": "impact_small", "line": "A CNN reuses", "word": "reuses", "db": -18 },
+    { "sound": "riser", "line": "And it reads handwritten digits", "word": "99%", "db": -22 },
+    { "sound": "impact_slam", "line": "And it reads handwritten digits", "word": "accuracy.", "db": -18 },
+
+    { "sound": "ui_tick", "line": "Convolution finds patterns", "word": "Convolution", "db": -20 },
+    { "sound": "ui_tick", "line": "Pooling keeps what matters", "word": "Pooling", "db": -20 },
+    { "sound": "ui_tick", "line": "Dense layers decide", "word": "Dense", "db": -20 },
+    { "sound": "reverse_suck", "line": "That is how a machine", "word": "see.", "edge": "end", "offset": 0.3, "db": -20 }
+  ]
+}

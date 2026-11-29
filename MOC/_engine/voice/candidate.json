@@ -1,0 +1,9 @@
+{
+  "instruct": "male, low pitch",
+  "seed": 22,
+  "language": "en",
+  "num_step": 32,
+  "ref_text": "Here is a simple idea, explained one step at a time. First we look at the whole picture. Then we zoom in on the one detail that matters, and finally we see why it works.",
+  "pitch": 151.8987341772152,
+  "sr": 24000
+}

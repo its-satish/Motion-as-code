@@ -1,0 +1,37 @@
+You can read this number in a split second.
+A computer cannot, because it only sees numbers.
+So how does a machine learn to see?
+This is a C N N, a convolutional neural network.
+In the next two minutes, you will watch one think.
+Here is our handwritten seven.
+Zoom in, and it falls apart into pixels.
+Each pixel is one number, from zero for black to two hundred fifty five for white.
+To the network, this seven is just a grid of brightness.
+Step one. Convolution.
+A tiny three by three filter slides across the grid, one step at a time.
+At every stop, it multiplies, adds, and writes a single number.
+Those numbers build a new grid, called a feature map.
+And look, it lights up exactly where the edges are.
+Step two. Pooling.
+A small window keeps only the strongest value in each patch.
+The map gets smaller, but the signal survives.
+Now stack it. Again, and again, and again.
+Each layer makes the maps smaller, deeper, and more abstract.
+Early layers see edges.
+Middle layers see curves.
+Deep layers see whole shapes.
+Step three. The decision.
+A dense layer turns every feature into ten scores, one for each digit.
+The highest score wins.
+Seven.
+But why not just use a normal network?
+Because a normal network wires every pixel to every neuron.
+That is millions of weights.
+A C N N reuses the same tiny filters everywhere.
+Far fewer weights, and much faster learning.
+And it reads handwritten digits with about ninety nine percent accuracy.
+So remember three steps.
+Convolution finds patterns.
+Pooling keeps what matters.
+Dense layers decide.
+That is how a machine learns to see.

@@ -1,0 +1,195 @@
+1
+00:00:00,480 --> 00:00:02,810
+You can read this number in a split second.
+
+2
+00:00:03,270 --> 00:00:06,120
+A computer cannot, because it only sees numbers.
+
+3
+00:00:06,470 --> 00:00:08,340
+So how does a machine learn to see?
+
+4
+00:00:08,860 --> 00:00:11,590
+This is a CNN, a convolutional neural network.
+
+5
+00:00:12,010 --> 00:00:14,000
+In the next two minutes, you will watch
+
+6
+00:00:14,020 --> 00:00:14,820
+one think.
+
+7
+00:00:15,790 --> 00:00:17,730
+Here is our handwritten seven.
+
+8
+00:00:18,090 --> 00:00:20,300
+Zoom in, and it falls apart into pixels.
+
+9
+00:00:20,650 --> 00:00:23,160
+Each pixel is one number, from zero for
+
+10
+00:00:23,180 --> 00:00:25,420
+black to 255 for white.
+
+11
+00:00:25,860 --> 00:00:28,100
+To the network, this seven is just a grid
+
+12
+00:00:28,120 --> 00:00:29,080
+of brightness.
+
+13
+00:00:29,850 --> 00:00:31,450
+Step one. Convolution.
+
+14
+00:00:31,920 --> 00:00:34,740
+A tiny 3×3 filter slides across the grid,
+
+15
+00:00:34,760 --> 00:00:36,100
+one step at a time.
+
+16
+00:00:36,600 --> 00:00:38,840
+At every stop, it multiplies, adds, and
+
+17
+00:00:38,860 --> 00:00:40,200
+writes a single number.
+
+18
+00:00:40,720 --> 00:00:42,840
+Those numbers build a new grid, called a
+
+19
+00:00:42,860 --> 00:00:43,660
+feature map.
+
+20
+00:00:44,250 --> 00:00:46,380
+And look, it lights up exactly where the
+
+21
+00:00:46,400 --> 00:00:47,200
+edges are.
+
+22
+00:00:48,030 --> 00:00:49,610
+Step two. Pooling.
+
+23
+00:00:50,150 --> 00:00:52,130
+A small window keeps only the strongest
+
+24
+00:00:52,150 --> 00:00:53,570
+value in each patch.
+
+25
+00:00:54,040 --> 00:00:56,590
+The map gets smaller, but the signal survives.
+
+26
+00:00:57,480 --> 00:00:59,770
+Now stack it. Again, and again, and again.
+
+27
+00:01:00,170 --> 00:01:02,480
+Each layer makes the maps smaller, deeper,
+
+28
+00:01:02,500 --> 00:01:03,650
+and more abstract.
+
+29
+00:01:04,300 --> 00:01:05,990
+Early layers see edges.
+
+30
+00:01:06,440 --> 00:01:08,160
+Middle layers see curves.
+
+31
+00:01:08,490 --> 00:01:10,330
+Deep layers see whole shapes.
+
+32
+00:01:11,090 --> 00:01:12,700
+Step three. The decision.
+
+33
+00:01:13,110 --> 00:01:15,360
+A dense layer turns every feature into ten
+
+34
+00:01:15,380 --> 00:01:17,210
+scores, one for each digit.
+
+35
+00:01:17,580 --> 00:01:19,240
+The highest score wins.
+
+36
+00:01:19,820 --> 00:01:20,620
+Seven.
+
+37
+00:01:21,460 --> 00:01:23,510
+But why not just use a normal network?
+
+38
+00:01:24,100 --> 00:01:26,510
+Because a normal network wires every pixel
+
+39
+00:01:26,530 --> 00:01:27,520
+to every neuron.
+
+40
+00:01:28,040 --> 00:01:29,670
+That is millions of weights.
+
+41
+00:01:30,270 --> 00:01:33,060
+A CNN reuses the same tiny filters everywhere.
+
+42
+00:01:33,500 --> 00:01:35,970
+Far fewer weights, and much faster learning.
+
+43
+00:01:36,330 --> 00:01:38,840
+And it reads handwritten digits with about
+
+44
+00:01:38,860 --> 00:01:40,620
+99% accuracy.
+
+45
+00:01:41,550 --> 00:01:43,220
+So remember three steps.
+
+46
+00:01:43,620 --> 00:01:45,270
+Convolution finds patterns.
+
+47
+00:01:45,900 --> 00:01:47,440
+Pooling keeps what matters.
+
+48
+00:01:48,080 --> 00:01:49,730
+Dense layers decide.
+
+49
+00:01:50,120 --> 00:01:52,060
+That is how a machine learns to see.

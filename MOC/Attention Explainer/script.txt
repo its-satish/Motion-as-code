@@ -1,0 +1,88 @@
+Read this sentence.
+The cat sat on the mat
+because it was tired.
+You instantly know what it means.
+A machine does not.
+Not without a trick.
+A trick called attention.
+
+This is attention.
+The engine inside
+every modern language model.
+Three ideas make it work.
+Query, key, and value.
+
+Here is our sentence again.
+Word by word.
+Picture every word asking a question.
+And holding an answer.
+
+Step one. Query.
+The word it sends
+out a query:
+what do I refer to?
+A query is simply
+a question one word asks
+of all the others.
+
+Step two. Key.
+Every other word holds a key,
+a label of what it offers.
+Cat's key might say:
+I am a noun,
+an animal, a living thing.
+Mat's key says something different:
+I am a flat object,
+a place.
+
+Step three. Match.
+The query is compared
+against every key
+with a dot product.
+A closer match
+between query and key
+scores higher.
+A softmax turns those scores
+into weights
+that add up to one.
+
+Step four. Value.
+Each word also carries a value,
+the information it actually holds.
+Attention blends every value together,
+weighted by those matching scores.
+Cat's value dominates the blend,
+because it scored
+the highest match.
+
+Attention.
+That blend becomes
+the new meaning
+of the word it,
+now pointing at cat.
+
+Every word does this
+for every other word,
+all at the same time.
+That parallel matching is why
+transformers can read
+a whole page at once.
+
+This is the exact mechanism
+inside models like {GPT|G P T},
+letting them understand context
+instead of guessing.
+
+No lookup table
+and no hand written rules,
+just math learning what matters.
+
+So remember three names, one trick.
+Query asks the question.
+Key offers the answer.
+Value delivers the meaning.
+
+That is how
+a machine learns
+what a word
+is really pointing at.

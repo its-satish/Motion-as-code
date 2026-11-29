@@ -1,0 +1,3 @@
+# One narration line per text line. Blank line = longer pause. Lines starting with # are ignored.
+# Numbers / symbols / acronyms need a spoken form: {CNN|C N N}  {3x3|three by three}  {28×28|twenty eight by twenty eight}
+Replace this with the narration.

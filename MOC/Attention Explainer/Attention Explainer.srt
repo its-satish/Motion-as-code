@@ -1,0 +1,303 @@
+1
+00:00:00,330 --> 00:00:01,930
+Read this sentence.
+
+2
+00:00:02,270 --> 00:00:03,970
+The cat sat on the mat
+
+3
+00:00:04,440 --> 00:00:06,080
+because it was tired.
+
+4
+00:00:06,700 --> 00:00:08,580
+You instantly know what it means.
+
+5
+00:00:09,100 --> 00:00:10,720
+A machine does not.
+
+6
+00:00:11,200 --> 00:00:12,550
+Not without a trick.
+
+7
+00:00:13,110 --> 00:00:14,870
+A trick called attention.
+
+8
+00:00:15,620 --> 00:00:17,150
+This is attention.
+
+9
+00:00:17,540 --> 00:00:18,920
+The engine inside
+
+10
+00:00:19,280 --> 00:00:21,190
+every modern language model.
+
+11
+00:00:21,660 --> 00:00:23,120
+Three ideas make it work.
+
+12
+00:00:23,600 --> 00:00:25,190
+Query, key, and value.
+
+13
+00:00:26,050 --> 00:00:27,820
+Here is our sentence again.
+
+14
+00:00:28,280 --> 00:00:29,680
+Word by word.
+
+15
+00:00:30,040 --> 00:00:32,190
+Picture every word asking a question.
+
+16
+00:00:32,590 --> 00:00:34,150
+And holding an answer.
+
+17
+00:00:35,070 --> 00:00:36,560
+Step one. Query.
+
+18
+00:00:36,980 --> 00:00:38,700
+The word it sends
+
+19
+00:00:39,040 --> 00:00:40,490
+out a query:
+
+20
+00:00:40,830 --> 00:00:42,430
+what do I refer to?
+
+21
+00:00:42,760 --> 00:00:44,520
+A query is simply
+
+22
+00:00:44,950 --> 00:00:46,820
+a question one word asks
+
+23
+00:00:47,180 --> 00:00:48,790
+of all the others.
+
+24
+00:00:49,760 --> 00:00:51,110
+Step two. Key.
+
+25
+00:00:51,490 --> 00:00:53,550
+Every other word holds a key,
+
+26
+00:00:53,980 --> 00:00:55,800
+a label of what it offers.
+
+27
+00:00:56,170 --> 00:00:57,960
+Cat's key might say:
+
+28
+00:00:58,460 --> 00:00:59,710
+I am a noun,
+
+29
+00:01:00,240 --> 00:01:02,070
+an animal, a living thing.
+
+30
+00:01:02,420 --> 00:01:04,590
+Mat's key says something different:
+
+31
+00:01:04,930 --> 00:01:06,380
+I am a flat object,
+
+32
+00:01:06,790 --> 00:01:08,020
+a place.
+
+33
+00:01:08,900 --> 00:01:10,380
+Step three. Match.
+
+34
+00:01:10,780 --> 00:01:12,490
+The query is compared
+
+35
+00:01:12,850 --> 00:01:14,440
+against every key
+
+36
+00:01:14,780 --> 00:01:16,180
+with a dot product.
+
+37
+00:01:17,000 --> 00:01:18,220
+A closer match
+
+38
+00:01:18,670 --> 00:01:20,310
+between query and key
+
+39
+00:01:20,860 --> 00:01:22,310
+scores higher.
+
+40
+00:01:22,680 --> 00:01:24,630
+A softmax turns those scores
+
+41
+00:01:25,020 --> 00:01:26,220
+into weights
+
+42
+00:01:26,750 --> 00:01:28,290
+that add up to one.
+
+43
+00:01:29,240 --> 00:01:30,790
+Step four. Value.
+
+44
+00:01:31,150 --> 00:01:33,140
+Each word also carries a value,
+
+45
+00:01:33,560 --> 00:01:35,530
+the information it actually holds.
+
+46
+00:01:36,000 --> 00:01:38,490
+Attention blends every value together,
+
+47
+00:01:39,030 --> 00:01:41,030
+weighted by those matching scores.
+
+48
+00:01:41,500 --> 00:01:43,630
+Cat's value dominates the blend,
+
+49
+00:01:43,900 --> 00:01:45,800
+because it scored
+
+50
+00:01:46,140 --> 00:01:47,820
+the highest match.
+
+51
+00:01:48,560 --> 00:01:49,480
+Attention.
+
+52
+00:01:49,900 --> 00:01:51,540
+That blend becomes
+
+53
+00:01:51,930 --> 00:01:53,500
+the new meaning
+
+54
+00:01:53,860 --> 00:01:55,230
+of the word it,
+
+55
+00:01:55,790 --> 00:01:57,410
+now pointing at cat.
+
+56
+00:01:58,190 --> 00:01:59,780
+Every word does this
+
+57
+00:02:00,140 --> 00:02:01,960
+for every other word,
+
+58
+00:02:02,520 --> 00:02:03,940
+all at the same time.
+
+59
+00:02:04,260 --> 00:02:06,040
+That parallel matching is why
+
+60
+00:02:06,500 --> 00:02:08,400
+transformers can read
+
+61
+00:02:08,760 --> 00:02:10,520
+a whole page at once.
+
+62
+00:02:11,260 --> 00:02:13,160
+This is the exact mechanism
+
+63
+00:02:13,550 --> 00:02:15,480
+inside models like GPT,
+
+64
+00:02:15,810 --> 00:02:17,720
+letting them understand context
+
+65
+00:02:18,150 --> 00:02:19,750
+instead of guessing.
+
+66
+00:02:20,670 --> 00:02:21,800
+No lookup table
+
+67
+00:02:22,140 --> 00:02:24,000
+and no hand written rules,
+
+68
+00:02:24,350 --> 00:02:26,230
+just math learning what matters.
+
+69
+00:02:27,140 --> 00:02:29,120
+So remember three names, one trick.
+
+70
+00:02:29,500 --> 00:02:31,180
+Query asks the question.
+
+71
+00:02:31,520 --> 00:02:33,050
+Key offers the answer.
+
+72
+00:02:33,450 --> 00:02:35,260
+Value delivers the meaning.
+
+73
+00:02:36,070 --> 00:02:37,500
+That is how
+
+74
+00:02:37,940 --> 00:02:39,500
+a machine learns
+
+75
+00:02:40,200 --> 00:02:41,020
+what a word
+
+76
+00:02:41,770 --> 00:02:43,400
+is really pointing at.

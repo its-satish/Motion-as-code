@@ -1,0 +1,54 @@
+{
+  "cut_sound": "whoosh_soft",
+  "cut_db": -22,
+  "cues": [
+    { "sound": "whoosh_fast",   "line": "A trick called attention.",              "word": "attention.", "offset": -0.1, "db": -22 },
+
+    { "sound": "riser",         "line": "This is attention.",                     "word": "attention.", "offset": -0.3, "db": -20 },
+    { "sound": "impact_slam",   "line": "This is attention.",                     "word": "attention.", "edge": "end", "db": -15 },
+
+    { "sound": "ui_blip",       "line": "Query, key, and value.",                 "word": "Query,", "db": -24 },
+    { "sound": "ui_blip",       "line": "Query, key, and value.",                 "word": "key,", "db": -24 },
+    { "sound": "ui_blip",       "line": "Query, key, and value.",                 "word": "value.", "db": -24 },
+
+    { "sound": "impact_slam",   "line": "Step one. Query.",                       "word": "Step", "db": -17 },
+    { "sound": "impact_small",  "line": "Step one. Query.",                       "word": "one.", "db": -20 },
+    { "sound": "impact_slam",   "line": "Step one. Query.",                       "word": "Query.", "edge": "end", "db": -15 },
+
+    { "sound": "impact_slam",   "line": "Step two. Key.",                        "word": "Step", "db": -17 },
+    { "sound": "impact_small",  "line": "Step two. Key.",                        "word": "two.", "db": -20 },
+    { "sound": "impact_slam",   "line": "Step two. Key.",                        "word": "Key.", "edge": "end", "db": -15 },
+
+    { "sound": "ui_tick",       "line": "Cat's key might say:",                   "word": "Cat's", "db": -22 },
+    { "sound": "ui_tick",       "line": "Mat's key says something different:",    "word": "Mat's", "db": -22 },
+
+    { "sound": "whoosh_fast",   "line": "with a dot product.",                    "word": "product.", "offset": -0.15, "db": -20 },
+    { "sound": "impact_small",  "line": "with a dot product.",                    "word": "product.", "edge": "end", "db": -18 },
+
+    { "sound": "ui_blip",       "line": "A softmax turns those scores",           "word": "softmax", "db": -22 },
+
+    { "sound": "impact_slam",   "line": "Step four. Value.",                      "word": "Step", "db": -17 },
+    { "sound": "impact_small",  "line": "Step four. Value.",                      "word": "four.", "db": -20 },
+    { "sound": "impact_slam",   "line": "Step four. Value.",                      "word": "Value.", "edge": "end", "db": -15 },
+
+    { "sound": "paper_slide",   "line": "Each word also carries a value,",        "word": "Each", "offset": -0.2, "db": -24 },
+    { "sound": "impact_small",  "line": "Cat's value dominates the blend,",       "word": "dominates,", "db": -18 },
+
+    { "sound": "riser",         "line": "Attention.",                            "word": "Attention.", "offset": -0.6, "db": -22 },
+    { "sound": "impact_slam",   "line": "Attention.",                            "word": "Attention.", "db": -14 },
+    { "sound": "confirm_chime", "line": "Attention.",                            "word": "Attention.", "edge": "end", "db": -17 },
+
+    { "sound": "ui_tick",       "line": "of the word it,",                       "word": "it,", "db": -20 },
+    { "sound": "impact_small",  "line": "now pointing at cat.",                  "word": "cat.", "db": -16 },
+    { "sound": "confirm_chime", "line": "now pointing at cat.",                  "word": "cat.", "edge": "end", "db": -18 },
+
+    { "sound": "ui_blip",       "line": "inside models like GPT,",               "word": "GPT,", "db": -22 },
+
+    { "sound": "ui_tick",       "line": "Query asks the question.",              "word": "Query", "db": -22 },
+    { "sound": "ui_tick",       "line": "Key offers the answer.",                "word": "Key", "db": -22 },
+    { "sound": "ui_tick",       "line": "Value delivers the meaning.",           "word": "Value", "db": -22 },
+
+    { "sound": "reverse_suck",  "line": "That is how",                           "word": "That", "db": -20 },
+    { "sound": "confirm_chime", "line": "is really pointing at.",                "word": "pointing", "edge": "end", "db": -18 }
+  ]
+}

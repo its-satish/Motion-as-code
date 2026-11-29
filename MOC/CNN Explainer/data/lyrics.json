@@ -1,0 +1,1693 @@
+{
+ "source": "MOC align.py (wav2vec2-base-960h CTC)",
+ "lines": [
+  {
+   "text": "You can read this number in a split second.",
+   "start": 0.48,
+   "end": 2.56,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.48,
+     "end": 0.58
+    },
+    {
+     "w": "can",
+     "start": 0.58,
+     "end": 0.74
+    },
+    {
+     "w": "read",
+     "start": 0.74,
+     "end": 0.94
+    },
+    {
+     "w": "this",
+     "start": 0.94,
+     "end": 1.12
+    },
+    {
+     "w": "number",
+     "start": 1.12,
+     "end": 1.6
+    },
+    {
+     "w": "in",
+     "start": 1.6,
+     "end": 1.74
+    },
+    {
+     "w": "a",
+     "start": 1.74,
+     "end": 1.86
+    },
+    {
+     "w": "split",
+     "start": 1.86,
+     "end": 2.22
+    },
+    {
+     "w": "second.",
+     "start": 2.22,
+     "end": 2.56
+    }
+   ]
+  },
+  {
+   "text": "A computer cannot, because it only sees numbers.",
+   "start": 3.27,
+   "end": 5.87,
+   "words": [
+    {
+     "w": "A",
+     "start": 3.27,
+     "end": 3.38
+    },
+    {
+     "w": "computer",
+     "start": 3.38,
+     "end": 3.88
+    },
+    {
+     "w": "cannot,",
+     "start": 3.88,
+     "end": 4.2
+    },
+    {
+     "w": "because",
+     "start": 4.54,
+     "end": 4.82
+    },
+    {
+     "w": "it",
+     "start": 4.82,
+     "end": 4.94
+    },
+    {
+     "w": "only",
+     "start": 4.94,
+     "end": 5.16
+    },
+    {
+     "w": "sees",
+     "start": 5.16,
+     "end": 5.44
+    },
+    {
+     "w": "numbers.",
+     "start": 5.44,
+     "end": 5.87
+    }
+   ]
+  },
+  {
+   "text": "So how does a machine learn to see?",
+   "start": 6.47,
+   "end": 8.09,
+   "words": [
+    {
+     "w": "So",
+     "start": 6.47,
+     "end": 6.68
+    },
+    {
+     "w": "how",
+     "start": 6.68,
+     "end": 6.88
+    },
+    {
+     "w": "does",
+     "start": 6.88,
+     "end": 7.06
+    },
+    {
+     "w": "a",
+     "start": 7.06,
+     "end": 7.12
+    },
+    {
+     "w": "machine",
+     "start": 7.12,
+     "end": 7.46
+    },
+    {
+     "w": "learn",
+     "start": 7.46,
+     "end": 7.68
+    },
+    {
+     "w": "to",
+     "start": 7.68,
+     "end": 7.82
+    },
+    {
+     "w": "see?",
+     "start": 7.82,
+     "end": 8.09
+    }
+   ]
+  },
+  {
+   "text": "This is a CNN, a convolutional neural network.",
+   "start": 8.86,
+   "end": 11.34,
+   "words": [
+    {
+     "w": "This",
+     "start": 8.86,
+     "end": 9.04
+    },
+    {
+     "w": "is",
+     "start": 9.04,
+     "end": 9.18
+    },
+    {
+     "w": "a",
+     "start": 9.18,
+     "end": 9.28
+    },
+    {
+     "w": "CNN,",
+     "start": 9.28,
+     "end": 10.04,
+     "syl": [
+      [
+       9.28,
+       9.54
+      ],
+      [
+       9.54,
+       9.76
+      ],
+      [
+       9.76,
+       10.04
+      ]
+     ]
+    },
+    {
+     "w": "a",
+     "start": 10.04,
+     "end": 10.1
+    },
+    {
+     "w": "convolutional",
+     "start": 10.1,
+     "end": 10.72
+    },
+    {
+     "w": "neural",
+     "start": 10.72,
+     "end": 10.92
+    },
+    {
+     "w": "network.",
+     "start": 10.92,
+     "end": 11.34
+    }
+   ]
+  },
+  {
+   "text": "In the next two minutes, you will watch one think.",
+   "start": 12.01,
+   "end": 14.53,
+   "words": [
+    {
+     "w": "In",
+     "start": 12.01,
+     "end": 12.12
+    },
+    {
+     "w": "the",
+     "start": 12.12,
+     "end": 12.24
+    },
+    {
+     "w": "next",
+     "start": 12.24,
+     "end": 12.5
+    },
+    {
+     "w": "two",
+     "start": 12.5,
+     "end": 12.68
+    },
+    {
+     "w": "minutes,",
+     "start": 12.68,
+     "end": 13.03
+    },
+    {
+     "w": "you",
+     "start": 13.18,
+     "end": 13.32
+    },
+    {
+     "w": "will",
+     "start": 13.32,
+     "end": 13.52
+    },
+    {
+     "w": "watch",
+     "start": 13.52,
+     "end": 13.8
+    },
+    {
+     "w": "one",
+     "start": 14.02,
+     "end": 14.32
+    },
+    {
+     "w": "think.",
+     "start": 14.32,
+     "end": 14.53
+    }
+   ]
+  },
+  {
+   "text": "Here is our handwritten seven.",
+   "start": 15.79,
+   "end": 17.48,
+   "words": [
+    {
+     "w": "Here",
+     "start": 15.79,
+     "end": 16.04
+    },
+    {
+     "w": "is",
+     "start": 16.04,
+     "end": 16.18
+    },
+    {
+     "w": "our",
+     "start": 16.18,
+     "end": 16.34
+    },
+    {
+     "w": "handwritten",
+     "start": 16.34,
+     "end": 16.98
+    },
+    {
+     "w": "seven.",
+     "start": 16.98,
+     "end": 17.48
+    }
+   ]
+  },
+  {
+   "text": "Zoom in, and it falls apart into pixels.",
+   "start": 18.09,
+   "end": 20.05,
+   "words": [
+    {
+     "w": "Zoom",
+     "start": 18.09,
+     "end": 18.44
+    },
+    {
+     "w": "in,",
+     "start": 18.44,
+     "end": 18.62
+    },
+    {
+     "w": "and",
+     "start": 18.62,
+     "end": 18.74
+    },
+    {
+     "w": "it",
+     "start": 18.74,
+     "end": 18.82
+    },
+    {
+     "w": "falls",
+     "start": 18.82,
+     "end": 19.08
+    },
+    {
+     "w": "apart",
+     "start": 19.08,
+     "end": 19.38
+    },
+    {
+     "w": "into",
+     "start": 19.38,
+     "end": 19.58
+    },
+    {
+     "w": "pixels.",
+     "start": 19.58,
+     "end": 20.05
+    }
+   ]
+  },
+  {
+   "text": "Each pixel is one number, from zero for black to 255 for white.",
+   "start": 20.65,
+   "end": 25.17,
+   "words": [
+    {
+     "w": "Each",
+     "start": 20.65,
+     "end": 20.92
+    },
+    {
+     "w": "pixel",
+     "start": 20.92,
+     "end": 21.34
+    },
+    {
+     "w": "is",
+     "start": 21.34,
+     "end": 21.56
+    },
+    {
+     "w": "one",
+     "start": 21.56,
+     "end": 21.76
+    },
+    {
+     "w": "number,",
+     "start": 21.76,
+     "end": 22.14
+    },
+    {
+     "w": "from",
+     "start": 22.28,
+     "end": 22.56
+    },
+    {
+     "w": "zero",
+     "start": 22.56,
+     "end": 23.0
+    },
+    {
+     "w": "for",
+     "start": 23.0,
+     "end": 23.18
+    },
+    {
+     "w": "black",
+     "start": 23.18,
+     "end": 23.58
+    },
+    {
+     "w": "to",
+     "start": 23.58,
+     "end": 23.72
+    },
+    {
+     "w": "255",
+     "start": 23.72,
+     "end": 24.74,
+     "syl": [
+      [
+       23.72,
+       23.9
+      ],
+      [
+       23.9,
+       24.14
+      ],
+      [
+       24.14,
+       24.44
+      ],
+      [
+       24.44,
+       24.74
+      ]
+     ]
+    },
+    {
+     "w": "for",
+     "start": 24.74,
+     "end": 24.92
+    },
+    {
+     "w": "white.",
+     "start": 24.92,
+     "end": 25.17
+    }
+   ]
+  },
+  {
+   "text": "To the network, this seven is just a grid of brightness.",
+   "start": 25.86,
+   "end": 28.83,
+   "words": [
+    {
+     "w": "To",
+     "start": 25.86,
+     "end": 26.0
+    },
+    {
+     "w": "the",
+     "start": 26.0,
+     "end": 26.12
+    },
+    {
+     "w": "network,",
+     "start": 26.12,
+     "end": 26.46
+    },
+    {
+     "w": "this",
+     "start": 26.75,
+     "end": 27.06
+    },
+    {
+     "w": "seven",
+     "start": 27.06,
+     "end": 27.44
+    },
+    {
+     "w": "is",
+     "start": 27.44,
+     "end": 27.53
+    },
+    {
+     "w": "just",
+     "start": 27.53,
+     "end": 27.78
+    },
+    {
+     "w": "a",
+     "start": 27.78,
+     "end": 27.88
+    },
+    {
+     "w": "grid",
+     "start": 27.88,
+     "end": 28.12
+    },
+    {
+     "w": "of",
+     "start": 28.12,
+     "end": 28.24
+    },
+    {
+     "w": "brightness.",
+     "start": 28.24,
+     "end": 28.83
+    }
+   ]
+  },
+  {
+   "text": "Step one. Convolution.",
+   "start": 29.85,
+   "end": 31.2,
+   "words": [
+    {
+     "w": "Step",
+     "start": 29.85,
+     "end": 30.26
+    },
+    {
+     "w": "one.",
+     "start": 30.26,
+     "end": 30.53
+    },
+    {
+     "w": "Convolution.",
+     "start": 30.53,
+     "end": 31.2
+    }
+   ]
+  },
+  {
+   "text": "A tiny 3×3 filter slides across the grid, one step at a time.",
+   "start": 31.92,
+   "end": 35.85,
+   "words": [
+    {
+     "w": "A",
+     "start": 31.92,
+     "end": 32.08
+    },
+    {
+     "w": "tiny",
+     "start": 32.08,
+     "end": 32.52
+    },
+    {
+     "w": "3×3",
+     "start": 32.52,
+     "end": 33.14,
+     "syl": [
+      [
+       32.52,
+       32.74
+      ],
+      [
+       32.74,
+       32.92
+      ],
+      [
+       32.92,
+       33.14
+      ]
+     ]
+    },
+    {
+     "w": "filter",
+     "start": 33.14,
+     "end": 33.48
+    },
+    {
+     "w": "slides",
+     "start": 33.48,
+     "end": 33.84
+    },
+    {
+     "w": "across",
+     "start": 33.84,
+     "end": 34.16
+    },
+    {
+     "w": "the",
+     "start": 34.16,
+     "end": 34.26
+    },
+    {
+     "w": "grid,",
+     "start": 34.26,
+     "end": 34.64
+    },
+    {
+     "w": "one",
+     "start": 34.76,
+     "end": 35.04
+    },
+    {
+     "w": "step",
+     "start": 35.04,
+     "end": 35.34
+    },
+    {
+     "w": "at",
+     "start": 35.34,
+     "end": 35.44
+    },
+    {
+     "w": "a",
+     "start": 35.44,
+     "end": 35.52
+    },
+    {
+     "w": "time.",
+     "start": 35.52,
+     "end": 35.85
+    }
+   ]
+  },
+  {
+   "text": "At every stop, it multiplies, adds, and writes a single number.",
+   "start": 36.6,
+   "end": 39.95,
+   "words": [
+    {
+     "w": "At",
+     "start": 36.6,
+     "end": 36.8
+    },
+    {
+     "w": "every",
+     "start": 36.8,
+     "end": 37.04
+    },
+    {
+     "w": "stop,",
+     "start": 37.04,
+     "end": 37.42
+    },
+    {
+     "w": "it",
+     "start": 37.42,
+     "end": 37.56
+    },
+    {
+     "w": "multiplies,",
+     "start": 37.56,
+     "end": 38.27
+    },
+    {
+     "w": "adds,",
+     "start": 38.46,
+     "end": 38.7
+    },
+    {
+     "w": "and",
+     "start": 38.7,
+     "end": 38.86
+    },
+    {
+     "w": "writes",
+     "start": 38.86,
+     "end": 39.17
+    },
+    {
+     "w": "a",
+     "start": 39.17,
+     "end": 39.34
+    },
+    {
+     "w": "single",
+     "start": 39.34,
+     "end": 39.68
+    },
+    {
+     "w": "number.",
+     "start": 39.68,
+     "end": 39.95
+    }
+   ]
+  },
+  {
+   "text": "Those numbers build a new grid, called a feature map.",
+   "start": 40.72,
+   "end": 43.39,
+   "words": [
+    {
+     "w": "Those",
+     "start": 40.72,
+     "end": 41.0
+    },
+    {
+     "w": "numbers",
+     "start": 41.0,
+     "end": 41.32
+    },
+    {
+     "w": "build",
+     "start": 41.32,
+     "end": 41.56
+    },
+    {
+     "w": "a",
+     "start": 41.56,
+     "end": 41.66
+    },
+    {
+     "w": "new",
+     "start": 41.66,
+     "end": 41.86
+    },
+    {
+     "w": "grid,",
+     "start": 41.86,
+     "end": 42.21
+    },
+    {
+     "w": "called",
+     "start": 42.5,
+     "end": 42.76
+    },
+    {
+     "w": "a",
+     "start": 42.76,
+     "end": 42.86
+    },
+    {
+     "w": "feature",
+     "start": 42.86,
+     "end": 43.18
+    },
+    {
+     "w": "map.",
+     "start": 43.18,
+     "end": 43.39
+    }
+   ]
+  },
+  {
+   "text": "And look, it lights up exactly where the edges are.",
+   "start": 44.25,
+   "end": 46.92,
+   "words": [
+    {
+     "w": "And",
+     "start": 44.25,
+     "end": 44.4
+    },
+    {
+     "w": "look,",
+     "start": 44.4,
+     "end": 44.71
+    },
+    {
+     "w": "it",
+     "start": 44.86,
+     "end": 45.04
+    },
+    {
+     "w": "lights",
+     "start": 45.04,
+     "end": 45.42
+    },
+    {
+     "w": "up",
+     "start": 45.42,
+     "end": 45.62
+    },
+    {
+     "w": "exactly",
+     "start": 45.62,
+     "end": 46.08
+    },
+    {
+     "w": "where",
+     "start": 46.08,
+     "end": 46.24
+    },
+    {
+     "w": "the",
+     "start": 46.24,
+     "end": 46.4
+    },
+    {
+     "w": "edges",
+     "start": 46.4,
+     "end": 46.76
+    },
+    {
+     "w": "are.",
+     "start": 46.76,
+     "end": 46.92
+    }
+   ]
+  },
+  {
+   "text": "Step two. Pooling.",
+   "start": 48.03,
+   "end": 49.36,
+   "words": [
+    {
+     "w": "Step",
+     "start": 48.03,
+     "end": 48.42
+    },
+    {
+     "w": "two.",
+     "start": 48.42,
+     "end": 48.78
+    },
+    {
+     "w": "Pooling.",
+     "start": 48.88,
+     "end": 49.36
+    }
+   ]
+  },
+  {
+   "text": "A small window keeps only the strongest value in each patch.",
+   "start": 50.15,
+   "end": 53.32,
+   "words": [
+    {
+     "w": "A",
+     "start": 50.15,
+     "end": 50.3
+    },
+    {
+     "w": "small",
+     "start": 50.3,
+     "end": 50.64
+    },
+    {
+     "w": "window",
+     "start": 50.64,
+     "end": 50.99
+    },
+    {
+     "w": "keeps",
+     "start": 50.99,
+     "end": 51.34
+    },
+    {
+     "w": "only",
+     "start": 51.34,
+     "end": 51.56
+    },
+    {
+     "w": "the",
+     "start": 51.56,
+     "end": 51.72
+    },
+    {
+     "w": "strongest",
+     "start": 51.72,
+     "end": 52.15
+    },
+    {
+     "w": "value",
+     "start": 52.15,
+     "end": 52.6
+    },
+    {
+     "w": "in",
+     "start": 52.6,
+     "end": 52.8
+    },
+    {
+     "w": "each",
+     "start": 52.8,
+     "end": 53.03
+    },
+    {
+     "w": "patch.",
+     "start": 53.03,
+     "end": 53.32
+    }
+   ]
+  },
+  {
+   "text": "The map gets smaller, but the signal survives.",
+   "start": 54.04,
+   "end": 56.34,
+   "words": [
+    {
+     "w": "The",
+     "start": 54.04,
+     "end": 54.16
+    },
+    {
+     "w": "map",
+     "start": 54.16,
+     "end": 54.36
+    },
+    {
+     "w": "gets",
+     "start": 54.36,
+     "end": 54.58
+    },
+    {
+     "w": "smaller,",
+     "start": 54.58,
+     "end": 54.99
+    },
+    {
+     "w": "but",
+     "start": 55.36,
+     "end": 55.48
+    },
+    {
+     "w": "the",
+     "start": 55.48,
+     "end": 55.62
+    },
+    {
+     "w": "signal",
+     "start": 55.62,
+     "end": 55.94
+    },
+    {
+     "w": "survives.",
+     "start": 55.94,
+     "end": 56.34
+    }
+   ]
+  },
+  {
+   "text": "Now stack it. Again, and again, and again.",
+   "start": 57.48,
+   "end": 59.52,
+   "words": [
+    {
+     "w": "Now",
+     "start": 57.48,
+     "end": 57.76
+    },
+    {
+     "w": "stack",
+     "start": 57.76,
+     "end": 58.12
+    },
+    {
+     "w": "it.",
+     "start": 58.12,
+     "end": 58.24
+    },
+    {
+     "w": "Again,",
+     "start": 58.24,
+     "end": 58.7
+    },
+    {
+     "w": "and",
+     "start": 58.7,
+     "end": 58.84
+    },
+    {
+     "w": "again,",
+     "start": 58.84,
+     "end": 59.12
+    },
+    {
+     "w": "and",
+     "start": 59.12,
+     "end": 59.24
+    },
+    {
+     "w": "again.",
+     "start": 59.24,
+     "end": 59.52
+    }
+   ]
+  },
+  {
+   "text": "Each layer makes the maps smaller, deeper, and more abstract.",
+   "start": 60.17,
+   "end": 63.4,
+   "words": [
+    {
+     "w": "Each",
+     "start": 60.17,
+     "end": 60.41
+    },
+    {
+     "w": "layer",
+     "start": 60.41,
+     "end": 60.7
+    },
+    {
+     "w": "makes",
+     "start": 60.7,
+     "end": 60.94
+    },
+    {
+     "w": "the",
+     "start": 60.94,
+     "end": 61.06
+    },
+    {
+     "w": "maps",
+     "start": 61.06,
+     "end": 61.32
+    },
+    {
+     "w": "smaller,",
+     "start": 61.32,
+     "end": 61.79
+    },
+    {
+     "w": "deeper,",
+     "start": 62.06,
+     "end": 62.5
+    },
+    {
+     "w": "and",
+     "start": 62.5,
+     "end": 62.68
+    },
+    {
+     "w": "more",
+     "start": 62.68,
+     "end": 63.02
+    },
+    {
+     "w": "abstract.",
+     "start": 63.02,
+     "end": 63.4
+    }
+   ]
+  },
+  {
+   "text": "Early layers see edges.",
+   "start": 64.3,
+   "end": 65.74,
+   "words": [
+    {
+     "w": "Early",
+     "start": 64.3,
+     "end": 64.58
+    },
+    {
+     "w": "layers",
+     "start": 64.58,
+     "end": 64.94
+    },
+    {
+     "w": "see",
+     "start": 64.94,
+     "end": 65.26
+    },
+    {
+     "w": "edges.",
+     "start": 65.26,
+     "end": 65.74
+    }
+   ]
+  },
+  {
+   "text": "Middle layers see curves.",
+   "start": 66.44,
+   "end": 67.91,
+   "words": [
+    {
+     "w": "Middle",
+     "start": 66.44,
+     "end": 66.76
+    },
+    {
+     "w": "layers",
+     "start": 66.76,
+     "end": 67.12
+    },
+    {
+     "w": "see",
+     "start": 67.12,
+     "end": 67.34
+    },
+    {
+     "w": "curves.",
+     "start": 67.34,
+     "end": 67.91
+    }
+   ]
+  },
+  {
+   "text": "Deep layers see whole shapes.",
+   "start": 68.49,
+   "end": 70.08,
+   "words": [
+    {
+     "w": "Deep",
+     "start": 68.49,
+     "end": 68.8
+    },
+    {
+     "w": "layers",
+     "start": 68.8,
+     "end": 69.16
+    },
+    {
+     "w": "see",
+     "start": 69.16,
+     "end": 69.38
+    },
+    {
+     "w": "whole",
+     "start": 69.38,
+     "end": 69.64
+    },
+    {
+     "w": "shapes.",
+     "start": 69.64,
+     "end": 70.08
+    }
+   ]
+  },
+  {
+   "text": "Step three. The decision.",
+   "start": 71.09,
+   "end": 72.45,
+   "words": [
+    {
+     "w": "Step",
+     "start": 71.09,
+     "end": 71.36
+    },
+    {
+     "w": "three.",
+     "start": 71.5,
+     "end": 71.79
+    },
+    {
+     "w": "The",
+     "start": 71.94,
+     "end": 72.08
+    },
+    {
+     "w": "decision.",
+     "start": 72.08,
+     "end": 72.45
+    }
+   ]
+  },
+  {
+   "text": "A dense layer turns every feature into ten scores, one for each digit.",
+   "start": 73.11,
+   "end": 76.96,
+   "words": [
+    {
+     "w": "A",
+     "start": 73.11,
+     "end": 73.24
+    },
+    {
+     "w": "dense",
+     "start": 73.24,
+     "end": 73.52
+    },
+    {
+     "w": "layer",
+     "start": 73.52,
+     "end": 73.82
+    },
+    {
+     "w": "turns",
+     "start": 73.82,
+     "end": 74.16
+    },
+    {
+     "w": "every",
+     "start": 74.16,
+     "end": 74.48
+    },
+    {
+     "w": "feature",
+     "start": 74.48,
+     "end": 74.84
+    },
+    {
+     "w": "into",
+     "start": 74.84,
+     "end": 75.05
+    },
+    {
+     "w": "ten",
+     "start": 75.05,
+     "end": 75.38
+    },
+    {
+     "w": "scores,",
+     "start": 75.38,
+     "end": 75.81
+    },
+    {
+     "w": "one",
+     "start": 76.02,
+     "end": 76.24
+    },
+    {
+     "w": "for",
+     "start": 76.24,
+     "end": 76.42
+    },
+    {
+     "w": "each",
+     "start": 76.42,
+     "end": 76.64
+    },
+    {
+     "w": "digit.",
+     "start": 76.64,
+     "end": 76.96
+    }
+   ]
+  },
+  {
+   "text": "The highest score wins.",
+   "start": 77.58,
+   "end": 78.99,
+   "words": [
+    {
+     "w": "The",
+     "start": 77.58,
+     "end": 77.72
+    },
+    {
+     "w": "highest",
+     "start": 77.72,
+     "end": 78.12
+    },
+    {
+     "w": "score",
+     "start": 78.12,
+     "end": 78.54
+    },
+    {
+     "w": "wins.",
+     "start": 78.54,
+     "end": 78.99
+    }
+   ]
+  },
+  {
+   "text": "Seven.",
+   "start": 79.82,
+   "end": 80.37,
+   "words": [
+    {
+     "w": "Seven.",
+     "start": 79.82,
+     "end": 80.37
+    }
+   ]
+  },
+  {
+   "text": "But why not just use a normal network?",
+   "start": 81.46,
+   "end": 83.26,
+   "words": [
+    {
+     "w": "But",
+     "start": 81.46,
+     "end": 81.62
+    },
+    {
+     "w": "why",
+     "start": 81.62,
+     "end": 81.8
+    },
+    {
+     "w": "not",
+     "start": 81.8,
+     "end": 81.96
+    },
+    {
+     "w": "just",
+     "start": 81.96,
+     "end": 82.26
+    },
+    {
+     "w": "use",
+     "start": 82.26,
+     "end": 82.44
+    },
+    {
+     "w": "a",
+     "start": 82.44,
+     "end": 82.58
+    },
+    {
+     "w": "normal",
+     "start": 82.58,
+     "end": 82.96
+    },
+    {
+     "w": "network?",
+     "start": 82.96,
+     "end": 83.26
+    }
+   ]
+  },
+  {
+   "text": "Because a normal network wires every pixel to every neuron.",
+   "start": 84.1,
+   "end": 87.27,
+   "words": [
+    {
+     "w": "Because",
+     "start": 84.1,
+     "end": 84.4
+    },
+    {
+     "w": "a",
+     "start": 84.4,
+     "end": 84.48
+    },
+    {
+     "w": "normal",
+     "start": 84.48,
+     "end": 84.84
+    },
+    {
+     "w": "network",
+     "start": 84.84,
+     "end": 85.16
+    },
+    {
+     "w": "wires",
+     "start": 85.16,
+     "end": 85.64
+    },
+    {
+     "w": "every",
+     "start": 85.75,
+     "end": 86.14
+    },
+    {
+     "w": "pixel",
+     "start": 86.14,
+     "end": 86.53
+    },
+    {
+     "w": "to",
+     "start": 86.53,
+     "end": 86.74
+    },
+    {
+     "w": "every",
+     "start": 86.74,
+     "end": 86.96
+    },
+    {
+     "w": "neuron.",
+     "start": 86.96,
+     "end": 87.27
+    }
+   ]
+  },
+  {
+   "text": "That is millions of weights.",
+   "start": 88.04,
+   "end": 89.42,
+   "words": [
+    {
+     "w": "That",
+     "start": 88.04,
+     "end": 88.24
+    },
+    {
+     "w": "is",
+     "start": 88.24,
+     "end": 88.52
+    },
+    {
+     "w": "millions",
+     "start": 88.52,
+     "end": 89.02
+    },
+    {
+     "w": "of",
+     "start": 89.02,
+     "end": 89.16
+    },
+    {
+     "w": "weights.",
+     "start": 89.16,
+     "end": 89.42
+    }
+   ]
+  },
+  {
+   "text": "A CNN reuses the same tiny filters everywhere.",
+   "start": 90.27,
+   "end": 92.81,
+   "words": [
+    {
+     "w": "A",
+     "start": 90.27,
+     "end": 90.44
+    },
+    {
+     "w": "CNN",
+     "start": 90.44,
+     "end": 91.04,
+     "syl": [
+      [
+       90.44,
+       90.7
+      ],
+      [
+       90.7,
+       90.9
+      ],
+      [
+       90.9,
+       91.04
+      ]
+     ]
+    },
+    {
+     "w": "reuses",
+     "start": 91.04,
+     "end": 91.42
+    },
+    {
+     "w": "the",
+     "start": 91.42,
+     "end": 91.52
+    },
+    {
+     "w": "same",
+     "start": 91.52,
+     "end": 91.74
+    },
+    {
+     "w": "tiny",
+     "start": 91.74,
+     "end": 92.0
+    },
+    {
+     "w": "filters",
+     "start": 92.0,
+     "end": 92.4
+    },
+    {
+     "w": "everywhere.",
+     "start": 92.4,
+     "end": 92.81
+    }
+   ]
+  },
+  {
+   "text": "Far fewer weights, and much faster learning.",
+   "start": 93.5,
+   "end": 95.72,
+   "words": [
+    {
+     "w": "Far",
+     "start": 93.5,
+     "end": 93.82
+    },
+    {
+     "w": "fewer",
+     "start": 93.82,
+     "end": 94.16
+    },
+    {
+     "w": "weights,",
+     "start": 94.16,
+     "end": 94.58
+    },
+    {
+     "w": "and",
+     "start": 94.58,
+     "end": 94.72
+    },
+    {
+     "w": "much",
+     "start": 94.72,
+     "end": 94.96
+    },
+    {
+     "w": "faster",
+     "start": 94.96,
+     "end": 95.4
+    },
+    {
+     "w": "learning.",
+     "start": 95.4,
+     "end": 95.72
+    }
+   ]
+  },
+  {
+   "text": "And it reads handwritten digits with about 99% accuracy.",
+   "start": 96.33,
+   "end": 100.37,
+   "words": [
+    {
+     "w": "And",
+     "start": 96.33,
+     "end": 96.48
+    },
+    {
+     "w": "it",
+     "start": 96.48,
+     "end": 96.6
+    },
+    {
+     "w": "reads",
+     "start": 96.6,
+     "end": 97.02
+    },
+    {
+     "w": "handwritten",
+     "start": 97.02,
+     "end": 97.54
+    },
+    {
+     "w": "digits",
+     "start": 97.54,
+     "end": 98.04
+    },
+    {
+     "w": "with",
+     "start": 98.36,
+     "end": 98.54
+    },
+    {
+     "w": "about",
+     "start": 98.54,
+     "end": 98.86
+    },
+    {
+     "w": "99%",
+     "start": 98.86,
+     "end": 99.81,
+     "syl": [
+      [
+       98.86,
+       99.24
+      ],
+      [
+       99.24,
+       99.5
+      ],
+      [
+       99.5,
+       99.81
+      ]
+     ]
+    },
+    {
+     "w": "accuracy.",
+     "start": 99.94,
+     "end": 100.37
+    }
+   ]
+  },
+  {
+   "text": "So remember three steps.",
+   "start": 101.55,
+   "end": 102.97,
+   "words": [
+    {
+     "w": "So",
+     "start": 101.55,
+     "end": 101.8
+    },
+    {
+     "w": "remember",
+     "start": 101.8,
+     "end": 102.26
+    },
+    {
+     "w": "three",
+     "start": 102.26,
+     "end": 102.5
+    },
+    {
+     "w": "steps.",
+     "start": 102.5,
+     "end": 102.97
+    }
+   ]
+  },
+  {
+   "text": "Convolution finds patterns.",
+   "start": 103.62,
+   "end": 105.02,
+   "words": [
+    {
+     "w": "Convolution",
+     "start": 103.62,
+     "end": 104.28
+    },
+    {
+     "w": "finds",
+     "start": 104.28,
+     "end": 104.62
+    },
+    {
+     "w": "patterns.",
+     "start": 104.62,
+     "end": 105.02
+    }
+   ]
+  },
+  {
+   "text": "Pooling keeps what matters.",
+   "start": 105.9,
+   "end": 107.19,
+   "words": [
+    {
+     "w": "Pooling",
+     "start": 105.9,
+     "end": 106.36
+    },
+    {
+     "w": "keeps",
+     "start": 106.36,
+     "end": 106.66
+    },
+    {
+     "w": "what",
+     "start": 106.66,
+     "end": 106.86
+    },
+    {
+     "w": "matters.",
+     "start": 106.86,
+     "end": 107.19
+    }
+   ]
+  },
+  {
+   "text": "Dense layers decide.",
+   "start": 108.08,
+   "end": 109.48,
+   "words": [
+    {
+     "w": "Dense",
+     "start": 108.08,
+     "end": 108.5
+    },
+    {
+     "w": "layers",
+     "start": 108.5,
+     "end": 108.88
+    },
+    {
+     "w": "decide.",
+     "start": 108.88,
+     "end": 109.48
+    }
+   ]
+  },
+  {
+   "text": "That is how a machine learns to see.",
+   "start": 110.12,
+   "end": 111.81,
+   "words": [
+    {
+     "w": "That",
+     "start": 110.12,
+     "end": 110.3
+    },
+    {
+     "w": "is",
+     "start": 110.3,
+     "end": 110.4
+    },
+    {
+     "w": "how",
+     "start": 110.4,
+     "end": 110.58
+    },
+    {
+     "w": "a",
+     "start": 110.58,
+     "end": 110.66
+    },
+    {
+     "w": "machine",
+     "start": 110.66,
+     "end": 111.08
+    },
+    {
+     "w": "learns",
+     "start": 111.08,
+     "end": 111.4
+    },
+    {
+     "w": "to",
+     "start": 111.4,
+     "end": 111.56
+    },
+    {
+     "w": "see.",
+     "start": 111.56,
+     "end": 111.81
+    }
+   ]
+  }
+ ]
+}
